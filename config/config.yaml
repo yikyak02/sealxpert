@@ -1,0 +1,55 @@
+# RFQ Processing System Configuration
+
+# Data paths
+data:
+  raw_pdfs_dir: "data/raw_pdfs"
+  labeled_dir: "data/labeled"
+  processed_dir: "data/processed"
+  pricebook_path: "Sample Pricebook Rev 1.xlsx"
+
+# PDF Extraction Model Configuration
+extraction:
+  model_name: "microsoft/layoutlmv3-base"  # Base model for fine-tuning
+  max_seq_length: 512
+  image_size: [224, 224]
+  batch_size: 4
+  learning_rate: 5e-5
+  num_epochs: 10
+  warmup_ratio: 0.1
+
+  # Labels for token classification
+  labels:
+    - "O"           # Outside any entity
+    - "B-IMPA"      # Beginning of IMPA code
+    - "I-IMPA"      # Inside IMPA code
+    - "B-DESC"      # Beginning of description
+    - "I-DESC"      # Inside description
+    - "B-QTY"       # Beginning of quantity
+    - "I-QTY"       # Inside quantity
+    - "B-UNIT"      # Beginning of unit
+    - "I-UNIT"      # Inside unit
+    - "B-LINENUM"   # Line number (to ignore)
+    - "I-LINENUM"
+
+# Product Matching Model Configuration
+matching:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  embedding_dim: 384
+  similarity_threshold: 0.7  # Minimum similarity for suggestions
+  top_k_alternatives: 3      # Number of alternatives to suggest
+
+  # Fine-tuning settings (if needed)
+  fine_tune: true
+  fine_tune_epochs: 5
+  fine_tune_batch_size: 32
+
+# Inference settings
+inference:
+  device: "auto"  # auto, cpu, cuda, mps
+  batch_size: 8
+
+# Output format
+output:
+  include_alternatives: true
+  include_confidence: true
+  currency: "SGD"
