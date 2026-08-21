@@ -1,0 +1,84 @@
+{
+  "filename": "CONLASH(0507PP)(4)-SHIN YI.pdf",
+  "num_pages": 1,
+  "customer_name": "CONLASH",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "812394",
+      "description": "ELASTOMER PUTTY FOR REPAIR, DIAMANT DIAGUM",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        94.00301361083984,
+        74.169921875,
+        127.5310287475586,
+        85.169921875
+      ],
+      "desc_bbox": [
+        144.64999389648438,
+        74.169921875,
+        377.4539794921875,
+        85.169921875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        379.8519592285156,
+        74.169921875,
+        438.9439697265625,
+        85.169921875
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "637450",
+      "description": "",
+      "quantity": 637450.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        195.93502807617188,
+        181.5499267578125,
+        226.38504028320312,
+        191.5499267578125
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        195.93502807617188,
+        181.5499267578125,
+        226.38504028320312,
+        191.5499267578125
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "812394",
+      "description": "SEALXPERT RUBBER REPAIR PUTTY (350 GRAMS) PL105 @",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        150.75282287597656,
+        293.97662353515625,
+        180.7768096923828,
+        306.2615966796875
+      ],
+      "desc_bbox": [
+        183.25282287597656,
+        293.97662353515625,
+        445.8878173828125,
+        306.2615966796875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        448.40283203125,
+        293.97662353515625,
+        501.934814453125,
+        306.2615966796875
+      ]
+    }
+  ],
+  "raw_text": "498. 812394       ELASTOMER PUTTY FOR REPAIR, DIAMANT DIAGUM 500GRM/SET                 1SET\nBest Regards,\nShin Yi\nMob:\n(65) 9235 6629\nCON-LASH SUPPLIES PTE LTD\n2 Tuas West Street, Singapore 637450\nTel:\n(65) 6551 9522 |\nFax:\n(65) 6863 6428 |\nEmail:\nconlash@singnet.com.sg\nOFFER:\nNo. 498 812394 SEALXPERT RUBBER REPAIR PUTTY (350 GRAMS) PL105 @ S$45.00/SET\nJuly 5, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

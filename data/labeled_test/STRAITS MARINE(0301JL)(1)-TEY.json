@@ -1,0 +1,141 @@
+{
+  "filename": "STRAITS MARINE(0301JL)(1)-TEY.pdf",
+  "num_pages": 1,
+  "customer_name": "STRAITS",
+  "line_items": [
+    {
+      "line_number": 40,
+      "impa_code": "",
+      "description": "Windproof Thermal ROCKBROS Cold",
+      "quantity": 15.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        120.0,
+        230.57945251464844,
+        302.6221923828125,
+        244.0360565185547
+      ],
+      "qty_bbox": [
+        342.0,
+        230.57945251464844,
+        353.22747802734375,
+        244.0360565185547
+      ],
+      "unit_bbox": [
+        390.0,
+        230.57945251464844,
+        406.6961364746094,
+        244.0360565185547
+      ]
+    },
+    {
+      "line_number": 41,
+      "impa_code": "",
+      "description": "with Fleece Lined (8 Thermajohn Men's",
+      "quantity": 15.0,
+      "unit": "PR",
+      "impa_bbox": null,
+      "desc_bbox": [
+        120.0,
+        271.85943603515625,
+        315.40594482421875,
+        285.3160400390625
+      ],
+      "qty_bbox": [
+        342.0,
+        271.85943603515625,
+        353.22747802734375,
+        285.3160400390625
+      ],
+      "unit_bbox": [
+        390.0,
+        271.85943603515625,
+        401.74365234375,
+        285.3160400390625
+      ]
+    },
+    {
+      "line_number": 43,
+      "impa_code": "",
+      "description": "Clear Lens and UVEX by Honeywell",
+      "quantity": 15.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        120.0,
+        326.5794372558594,
+        318.4226379394531,
+        340.0360412597656
+      ],
+      "qty_bbox": [
+        342.0,
+        326.5794372558594,
+        353.22747802734375,
+        340.0360412597656
+      ],
+      "unit_bbox": [
+        390.0,
+        326.5794372558594,
+        406.6961364746094,
+        340.0360412597656
+      ]
+    },
+    {
+      "line_number": 44,
+      "impa_code": "",
+      "description": "UVXS3970D, Uvex Stealth OTG",
+      "quantity": 15.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        120.0,
+        381.2994384765625,
+        309.29864501953125,
+        394.75604248046875
+      ],
+      "qty_bbox": [
+        342.0,
+        381.2994384765625,
+        353.22747802734375,
+        394.75604248046875
+      ],
+      "unit_bbox": [
+        390.0,
+        381.2994384765625,
+        406.6961364746094,
+        394.75604248046875
+      ]
+    },
+    {
+      "line_number": 46,
+      "impa_code": "",
+      "description": "Wall Tiles Floor Agent Ovieome 180ml",
+      "quantity": 10.0,
+      "unit": "CAN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        120.0,
+        466.0194396972656,
+        301.8689270019531,
+        479.4760437011719
+      ],
+      "qty_bbox": [
+        342.0,
+        466.0194396972656,
+        353.22747802734375,
+        479.4760437011719
+      ],
+      "unit_bbox": [
+        390.0,
+        466.0194396972656,
+        409.3554382324219,
+        479.4760437011719
+      ]
+    }
+  ],
+  "raw_text": "STRAITS MARINE (RFQ) MARKING\n:- SQ3876B\nDear Sir/Madam\nWe kindly request you to submit quotation for above marking for the below list of item.\nLIST OF ITEM(FILL IN PRICE & REMARK INSIDE COLUM)\n18\nIMPA#:\n450551/ISSA#:\n7563531\nMOLYKOTE 111\nCOMPOUND 150 GR\n20\nCAN\n40\nWindproof Thermal\nROCKBROS Cold\nWeather Balaclava Ski\nMask for Men\n15\nPCS\n41\nwith Fleece Lined (8\nmedium / 7 Large)\nThermajohn Men's\nUltra Soft Thermal\nUnderwear Long\nJohns Set\n15\nPR\n43\nClear Lens and\nUvextra Anti-Fog\nCoating, Standard\nUVEX by Honeywell\nS4040 Tirade Sealed\nSafety Eyewear with\nBlack Frame,\n15\nPCS\n44\nUVXS3970D,\nNeoprene Headband,\nNavy Body, Clear Lens\nUvex Stealth OTG\nSafety Goggles with\nAnti-Fog/Anti-Scratch\nCoating\n15\nPCS\n45\nIMPA 511092\nSISAL MATTING 90\nCM X 90 MTR\n1\nROL\n46\nWall Tiles Floor Agent\nRepair Tile Fill Joints\nAgent\nOvieome 180ml\nWaterproof Mould\nProof Ceramic Tile\nGlue Sealant\n10\nCAN\nWe are looking forward to receiving your quotation asap.\nHAVE A NICE DAY^^\nREGARDS\nTEY\nT:\n+65 6472 1241\nE:\nship@straitsmarinesupply.com\nOFFER:\nITEM NO. 18 450551 SEALXPERT 111 SILICONE COMPOUND (500 GRAMS) SC111A @S$35.00/CAN\nJAN. 03, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

@@ -295,16 +295,22 @@ class ProductMatcher:
                 lines.append(f"  Matched: [{mp['impa']}] {mp['description']}")
                 lines.append(f"           Internal: {mp['internal_code']} - "
                             f"{mp['internal_description']}")
-                lines.append(f"  Unit Price: ${item['unit_price']:.2f}")
-                lines.append(f"  Total: ${item['total_price']:.2f}")
+                unit_price = item.get('unit_price')
+                total_price = item.get('total_price')
+                unit_str = f"${unit_price:.2f}" if unit_price is not None else "N/A"
+                total_str = f"${total_price:.2f}" if total_price is not None else "N/A"
+                lines.append(f"  Unit Price: {unit_str}")
+                lines.append(f"  Total: {total_str}")
             else:
                 lines.append("  ** NO MATCH FOUND **")
 
             if include_alternatives and item['alternatives']:
                 lines.append("  Alternatives:")
                 for alt in item['alternatives']:
+                    alt_price = alt.get('unit_price')
+                    alt_price_str = f"${alt_price:.2f}" if alt_price is not None else "N/A"
                     lines.append(f"    - [{alt['impa']}] {alt['description']} "
-                               f"@ ${alt['unit_price']:.2f} "
+                               f"@ {alt_price_str} "
                                f"(Similarity: {alt['similarity']:.1%})")
 
             lines.append("-" * 80)

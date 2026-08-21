@@ -1,0 +1,73 @@
+{
+  "filename": "RMS(2208LG)(2)-DANA.pdf",
+  "num_pages": 1,
+  "customer_name": "RMS",
+  "line_items": [
+    {
+      "line_number": 19,
+      "impa_code": "549599",
+      "description": "549599",
+      "quantity": 1.0,
+      "unit": "PC",
+      "impa_bbox": [
+        100.19995880126953,
+        259.83758544921875,
+        133.76292419433594,
+        270.874267578125
+      ],
+      "desc_bbox": [
+        100.19995880126953,
+        259.83758544921875,
+        133.76292419433594,
+        270.874267578125
+      ],
+      "qty_bbox": [
+        473.1598205566406,
+        259.83758544921875,
+        492.7925109863281,
+        270.874267578125
+      ],
+      "unit_bbox": [
+        144.4799346923828,
+        259.83758544921875,
+        167.85755920410156,
+        270.874267578125
+      ]
+    },
+    {
+      "line_number": 21,
+      "impa_code": "175496",
+      "description": "175496 175496",
+      "quantity": 5.0,
+      "unit": "PC",
+      "impa_bbox": [
+        100.19995880126953,
+        302.31756591796875,
+        133.76292419433594,
+        313.354248046875
+      ],
+      "desc_bbox": [
+        100.19995880126953,
+        302.31756591796875,
+        402.8075256347656,
+        313.354248046875
+      ],
+      "qty_bbox": [
+        473.1598205566406,
+        302.31756591796875,
+        492.7925109863281,
+        313.354248046875
+      ],
+      "unit_bbox": [
+        180.4899139404297,
+        302.31756591796875,
+        203.74752807617188,
+        313.354248046875
+      ]
+    }
+  ],
+  "raw_text": "Dear Sirs/Madam\nGood day\nPlease offer\nSingapore\nprice  and lead time before\n15:00\n, which will be highly appreciated\n.\nif no stock, pls tell del\nivery time.\n19\n549599\n(PCS) BLIND GROOMER KIT RS CATALOGUE STOCK NO.: 549-599\n1.00\nPCE\n20\n175318\n175318 (PCS) WD-40 400ML CATALOGUE: 175318 IMPA 5th\nEdition: 450607 ISSA SHIP STORES CATALOGUE: 5340001\n5.00\nPCE\n21\n175496\n175496 (PCS) CRC BRAKLEEN 300ML CATALOGUE: 175496\n5.00\nPCE\n22\n175470\n175470 (PCS) CRC CONTACT CLEANER QUICK DRY 300ML\nCATALOGUE: 175470 IMPA 5th Edition: 450656\n5.00\nPCE\n23\n175568\n175568 (PCS) CRC ZINC 400ML CATALOGUE: 175568 IMPA 5th\nEdition: 450587 ISSA SHIP STORES CATALOGUE: 5306801\n3.00\nPCE\nBest regards,\nDANA(Ms)/\n\u674e\u53cc\n\u5a07\nQuotation Assistant\nRMS MARINE & OFFSHORE SERVICE (SINGAPORE) PTE LTD.\nAddress: 20 Tuas Avenue 6 639307\nMob / WeChat/WhatsApp:+86-13780336232\nE:\nenquiry@rmsmarineservice.com\nwww.rmsmarineservice.com\n(Reliable & Responsive!)\nOffices: China\u00b7Korea\u00b7Singapore\u00b7Europe\nScope: Store\u00b7Food\u00b7FSR\u00b7Engineering\u00b7Spare\u00b7Offshore\u00b7Cruise\u00b7Logistics\u00b7Agency\nP\nPlease consider the environment before printing this e-mail. RMS Marine is ISO 14001 certified\nand respects our environment.\nOFFER:\nNo. 20 450607 SEALXPERT SP60 SILICONE GREASE (450 ML) @ S$8.00/CAN (\nQUOTE BASED ON IMPA CODE\n)\nOR SEALXPERT SP40 MULTIPURPOSE LUBRICANT (450ML) \"STOCK\" (\nQUOTE BASED ON DESCRIPTION\n)\nRECOMMEND:\nNo. 21 SEALXPERT SP20 CLEANER AND DEGREASER (450 ML) @ S$10.00/CAN\nNo. 22 450656 SEALXPERT SP20 CLEANER AND DEGREASER (450 ML) @ S$10.00/CAN (\nQUOTE BASED ON IMPA CODE\n)\nOR SEALXPERT SP10 CONTACT CLEANER (450 ML) \"STOCK\" (\nQUOTE BASED ON DESCRIPTION\n)\nOR CRC CO CONTACT CLEANER (300 GRAMS) @ S$8.00/CAN (\nQUOTE BASED ON DESCRIPTION\n)\nNo. 23 450587 SEALXPERT SP30 ZINC COLD-GALVANISING (BRIGHT) (450 ML) @ S$8.00/CAN\nAUGUST 22, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

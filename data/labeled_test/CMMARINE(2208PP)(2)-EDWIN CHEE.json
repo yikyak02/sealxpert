@@ -1,0 +1,427 @@
+{
+  "filename": "CMMARINE(2208PP)(2)-EDWIN CHEE.pdf",
+  "num_pages": 1,
+  "customer_name": "CMMARINE",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "550108",
+      "description": "550108 Laundry Soap Powder,",
+      "quantity": 0,
+      "unit": "CARTON",
+      "impa_bbox": [
+        117.0199966430664,
+        84.71990966796875,
+        147.27999877929688,
+        94.71990966796875
+      ],
+      "desc_bbox": [
+        84.42500305175781,
+        84.71990966796875,
+        538.6500244140625,
+        94.71990966796875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        255.5999755859375,
+        84.71990966796875,
+        315.4699401855469,
+        94.71990966796875
+      ]
+    },
+    {
+      "line_number": 2,
+      "impa_code": "550110",
+      "description": "550110 Laundry Soap powder with Enzyme, 1.0kgs",
+      "quantity": 0,
+      "unit": "PKT",
+      "impa_bbox": [
+        117.0199966430664,
+        98.919921875,
+        147.27999877929688,
+        108.919921875
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        98.919921875,
+        541.0399780273438,
+        108.919921875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        480.1499938964844,
+        98.919921875,
+        493.2900085449219,
+        108.919921875
+      ]
+    },
+    {
+      "line_number": 3,
+      "impa_code": "550160",
+      "description": "550160 All purpose Liquid Cleaner with Ammonia, 2Ltrs 6 btl/case",
+      "quantity": 0,
+      "unit": "CARTON",
+      "impa_bbox": [
+        117.0199966430664,
+        118.3299560546875,
+        147.27999877929688,
+        128.3299560546875
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        112.12994384765625,
+        538.6500244140625,
+        134.3299560546875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        471.54998779296875,
+        118.3299560546875,
+        501.6500244140625,
+        128.3299560546875
+      ]
+    },
+    {
+      "line_number": 4,
+      "impa_code": "174301",
+      "description": "174301 Safety matches,",
+      "quantity": 0,
+      "unit": "PKT",
+      "impa_bbox": [
+        117.0199966430664,
+        138.72991943359375,
+        147.27999877929688,
+        148.72991943359375
+      ],
+      "desc_bbox": [
+        84.42500305175781,
+        138.72991943359375,
+        227.1099853515625,
+        148.72991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        229.20997619628906,
+        138.72991943359375,
+        262.3399963378906,
+        148.72991943359375
+      ]
+    },
+    {
+      "line_number": 5,
+      "impa_code": "174564",
+      "description": "174564 Electric Blenders, 1.4 Ltrs, 220V",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        117.0199966430664,
+        153.919921875,
+        147.27999877929688,
+        163.919921875
+      ],
+      "desc_bbox": [
+        84.42500305175781,
+        153.919921875,
+        538.6500244140625,
+        163.919921875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        480.54998779296875,
+        153.919921875,
+        492.8699951171875,
+        163.919921875
+      ]
+    },
+    {
+      "line_number": 6,
+      "impa_code": "171737",
+      "description": "171737 Cast Aluminium Steak Pan, cast alum, oval, 320x240mm",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        117.0199966430664,
+        168.949951171875,
+        147.27999877929688,
+        178.949951171875
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        168.949951171875,
+        538.6500244140625,
+        178.949951171875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        481.95001220703125,
+        168.949951171875,
+        491.3800354003906,
+        178.949951171875
+      ]
+    },
+    {
+      "line_number": 7,
+      "impa_code": "174207",
+      "description": "174207 Cellophane Wrapping Foil",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        117.0199966430664,
+        184.14990234375,
+        147.27999877929688,
+        194.14990234375
+      ],
+      "desc_bbox": [
+        84.42500305175781,
+        184.14990234375,
+        266.8899230957031,
+        194.14990234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        479.95001220703125,
+        184.14990234375,
+        493.2600402832031,
+        194.14990234375
+      ]
+    },
+    {
+      "line_number": 8,
+      "impa_code": "174202",
+      "description": "174202 Aluminium Cooking Foil, 450mm x 30Mtr",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        117.0199966430664,
+        199.34991455078125,
+        147.27999877929688,
+        209.34991455078125
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        199.34991455078125,
+        328.6199645996094,
+        209.34991455078125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        481.95001220703125,
+        199.34991455078125,
+        491.3800354003906,
+        209.34991455078125
+      ]
+    },
+    {
+      "line_number": 9,
+      "impa_code": "173277",
+      "description": "173277 Stainless Steel Basket, Round basket, 400 x 165mm",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        117.0199966430664,
+        219.949951171875,
+        147.27999877929688,
+        229.949951171875
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        213.949951171875,
+        538.6500244140625,
+        236.14990234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        481.95001220703125,
+        219.949951171875,
+        491.3800354003906,
+        229.949951171875
+      ]
+    },
+    {
+      "line_number": 10,
+      "impa_code": "173692",
+      "description": "173692 Aluminium Food Steamer, Body, 510mm, 3 tray",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        117.0199966430664,
+        240.74993896484375,
+        147.27999877929688,
+        250.74993896484375
+      ],
+      "desc_bbox": [
+        81.82499694824219,
+        240.74993896484375,
+        538.6500244140625,
+        250.74993896484375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        481.95001220703125,
+        240.74993896484375,
+        491.3800354003906,
+        250.74993896484375
+      ]
+    },
+    {
+      "line_number": 11,
+      "impa_code": "173697",
+      "description": "173697 Aluminium Food Steamer, Cover, 510mm",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        117.0199966430664,
+        255.949951171875,
+        147.27999877929688,
+        265.949951171875
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        255.949951171875,
+        538.6500244140625,
+        265.949951171875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        481.95001220703125,
+        255.949951171875,
+        491.3800354003906,
+        265.949951171875
+      ]
+    },
+    {
+      "line_number": 12,
+      "impa_code": "174169",
+      "description": "174169 Plastic Bags for garbage disposal,1",
+      "quantity": 0,
+      "unit": "PKT",
+      "impa_bbox": [
+        117.0199966430664,
+        271.34991455078125,
+        147.27999877929688,
+        281.34991455078125
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        271.34991455078125,
+        301.219970703125,
+        281.34991455078125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        303.53997802734375,
+        271.34991455078125,
+        319.3999938964844,
+        281.34991455078125
+      ]
+    },
+    {
+      "line_number": 13,
+      "impa_code": "174176",
+      "description": "174176 Plastic Bags for garbage disposal, 1",
+      "quantity": 0,
+      "unit": "PKT",
+      "impa_bbox": [
+        117.0199966430664,
+        286.5799560546875,
+        147.27999877929688,
+        296.5799560546875
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        286.5799560546875,
+        303.41998291015625,
+        296.5799560546875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        305.739990234375,
+        286.5799560546875,
+        321.6000061035156,
+        296.5799560546875
+      ]
+    },
+    {
+      "line_number": 14,
+      "impa_code": "174072",
+      "description": "174072 3M scotch-Brite Cleaner, Sponge Ace S",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        117.0199966430664,
+        301.7698974609375,
+        147.27999877929688,
+        311.7698974609375
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        301.7698974609375,
+        319.20001220703125,
+        311.7698974609375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        481.95001220703125,
+        301.7698974609375,
+        491.3800354003906,
+        311.7698974609375
+      ]
+    },
+    {
+      "line_number": 15,
+      "impa_code": "550504",
+      "description": "550504 Floor Stripper, New Powerful Bika, Size",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        117.0199966430664,
+        316.97991943359375,
+        147.27999877929688,
+        326.97991943359375
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        316.97991943359375,
+        320.3100280761719,
+        326.97991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        322.530029296875,
+        316.97991943359375,
+        362.9400329589844,
+        326.97991943359375
+      ]
+    },
+    {
+      "line_number": 16,
+      "impa_code": "550542",
+      "description": "550542 Synthetic Chemical Wax Self Shining, Impress coat,",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        117.0199966430664,
+        339.3799133300781,
+        147.27999877929688,
+        349.3799133300781
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        339.3799133300781,
+        538.6500244140625,
+        357.5799255371094
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        370.3099365234375,
+        339.3799133300781,
+        409.5399475097656,
+        349.3799133300781
+      ]
+    }
+  ],
+  "raw_text": "Good day,\nPlease assist a quote:\nNO.\nNO\nITEM DESCRIPTION\nUNIT\nREQD\n1\n550108\nLaundry Soap Powder, 10kgs/cartons.\ncartons\n5\n2\n550110\nLaundry Soap powder with Enzyme, 1.0kgs\npkt\n50\n3\n550160\nAll purpose Liquid Cleaner with Ammonia, 2Ltrs\n6 btl/case\ncartons\n1\n4\n174301\nSafety matches, 12's/pkt\npkt\n15 pkt\n5\n174564\nElectric Blenders, 1.4 Ltrs, 220V\nset\n1\n6\n171737\nCast Aluminium Steak Pan, cast alum, oval, 320x240mm\npc\n1\n7\n174207\nCellophane Wrapping Foil\npcs\n6\n8\n174202\nAluminium Cooking Foil, 450mm x 30Mtr\npc\n6\n9\n173277\nStainless Steel Basket, Round basket,\n400 x 165mm\npc\n1\n10\n173692\nAluminium Food Steamer, Body, 510mm, 3 tray\npc\n3\n11\n173697\nAluminium Food Steamer, Cover, 510mm\npc\n1\n12\n174169\nPlastic Bags for garbage disposal,1 pkt: 50shts\npkt\n2\n13\n174176\nPlastic Bags for garbage disposal, 1 pkt: 50shts\npkt\n2\n14\n174072\n3M scotch-Brite Cleaner, Sponge Ace S\npc\n30\n15\n550504\nFloor Stripper, New Powerful Bika, Size 18Ltr/Can\nCan\n2\n16\n550542\nSynthetic Chemical Wax Self Shining, Impress coat, 18Ltr/can\nCan\n2\nThanks & Best Regards\nEdwin Chee\nCM\nMARINE SERVICES PTE LTD\n1 Kaki Bukit Road 1\n#03-40 Enterprise One\nSingapore 415934\nTel : (65) 6744 1227\nFax : (65) 6745 6614\nEmail : cmmarine@singnet.com.sg\nWebsite : http://www.cmmarine.com.sg\nOFFER:\nNo. 1 550108 BRIGHTMAX DETERGENT POWDER (10 KG) @ S$8.00/BAG\nNo. 2 550110 BRIGHTMAX DETERGENT POWDER (1 KG) @ S$1.00/PCK\nNo. 3 550160 BRIGHTMAX ALL PURPOSE CLEANER WITH AMMONIA (1 LTR) @ S$1.80/BOT\nNo. 15 550504 BRIGHTMAX FLOOR WAX STRIPPER (18 LTR) @ S$32.00/CAN\nNo. 16 550542 BRIGHTMAX FLOOR WAX (18 LTR) @ S$45.00/CAN\nAugust 22, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

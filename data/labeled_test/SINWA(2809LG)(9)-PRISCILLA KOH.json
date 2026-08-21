@@ -1,0 +1,142 @@
+{
+  "filename": "SINWA(2809LG)(9)-PRISCILLA KOH.pdf",
+  "num_pages": 1,
+  "customer_name": "SINWA",
+  "line_items": [
+    {
+      "line_number": 19,
+      "impa_code": "",
+      "description": "Brake cleaner 500ml spray | Ref. No.- N/A",
+      "quantity": 20.0,
+      "unit": "CAN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        150.4609375,
+        100.47764587402344,
+        338.18365478515625,
+        111.51434326171875
+      ],
+      "qty_bbox": [
+        368.0299377441406,
+        100.47764587402344,
+        379.1456604003906,
+        111.51434326171875
+      ],
+      "unit_bbox": [
+        406.544677734375,
+        100.47764587402344,
+        425.91424560546875,
+        111.51434326171875
+      ]
+    },
+    {
+      "line_number": 23,
+      "impa_code": "",
+      "description": "GLUE CYANOACRYLATE LOCTITE 454, INSENSITIVE INSTANT GEL 3GRM /Loctite",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        150.46095275878906,
+        140.6776580810547,
+        501.3064880371094,
+        151.71435546875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "812779",
+      "description": "2",
+      "quantity": 0,
+      "unit": "BOTTLE",
+      "impa_bbox": [
+        72.11947631835938,
+        207.8776092529297,
+        105.6824722290039,
+        218.914306640625
+      ],
+      "desc_bbox": [
+        125.52377319335938,
+        207.8776092529297,
+        131.11770629882812,
+        218.914306640625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        165.9541015625,
+        207.8776092529297,
+        199.88653564453125,
+        218.914306640625
+      ]
+    },
+    {
+      "line_number": 118,
+      "impa_code": "",
+      "description": "LOCTITE 55 pipe sealing cord (150 meters) |",
+      "quantity": 3.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        151.0644073486328,
+        248.19761657714844,
+        347.2047119140625,
+        259.23431396484375
+      ],
+      "qty_bbox": [
+        366.9580078125,
+        248.19761657714844,
+        372.55194091796875,
+        259.23431396484375
+      ],
+      "unit_bbox": [
+        407.2685546875,
+        248.19761657714844,
+        423.9750061035156,
+        259.23431396484375
+      ]
+    },
+    {
+      "line_number": 28,
+      "impa_code": "",
+      "description": ", Joo Koon Circle",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        166.20269775390625,
+        371.3175048828125,
+        239.36021423339844,
+        382.35418701171875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "629057",
+      "description": "",
+      "quantity": 629057.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        199.66822814941406,
+        384.63751220703125,
+        233.1111602783203,
+        395.6741943359375
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        199.66822814941406,
+        384.63751220703125,
+        233.1111602783203,
+        395.6741943359375
+      ],
+      "unit_bbox": null
+    }
+  ],
+  "raw_text": "PLS QUOTE\n19                           Brake cleaner 500ml spray | Ref. No.- N/A            20           CAN\n23                           GLUE CYANOACRYLATE LOCTITE 454, INSENSITIVE INSTANT GEL 3GRM /Loctite\ninstant adhesives cure very quickly when confined between surfaces, triggered by the humidity on\nthe surfaces. Cyanoacrylates are chosen for bonding small parts to achieve extremely fast fixturing.\nThey are clean and easy to apply and join a wide variety of dissimilar materials. From among the\nvarious types of products, the most common products are listed below. | Ref. No.-\n812779        2              BOTTLE\n118                         LOCTITE 55 pipe sealing cord (150 meters) |        3              PCS\nRegards,\nPriscilla Koh\nSinwa Singapore Pte Ltd\n28 , Joo Koon Circle\nSingapore 629057\nTel: 65-6349 5997\nHP: 65-96251300\nFax: 65-6862 8300\nRECOMMEND:\nNo. 19 SEALXPERT SP20 CLEANER AND DEGREASER (450 ML) @ S$8.50/CAN\nOFFER:\nNo. 23 SEALXPERT CYANOACRYLATE ADHESIVE CA480 (20 GRAMS) @ S$10.60/BOTTLTE\nOR LOCTITE 454 PRISM CLEAR INSTANT GLUE, 20GRM @ S$23.00/BOTTLE\nSEPTEMBER 28, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

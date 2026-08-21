@@ -1,0 +1,765 @@
+{
+  "filename": "RICHSHORE(2809JR)(1)-ANGELA LAU.pdf",
+  "num_pages": 1,
+  "customer_name": "RICHSHORE",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "WRAPPING FOIL CELLOPHANE, 450MMX600MTR WRAPPING FOIL CELLOPHANE (IMPA 17-42-09) WRAPPING FOIL CELLOPHANE",
+      "quantity": 20.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.59309387207031,
+        64.520751953125,
+        634.0745849609375,
+        75.5710678100586
+      ],
+      "qty_bbox": [
+        648.828857421875,
+        64.520751953125,
+        660.078369140625,
+        75.5710678100586
+      ],
+      "unit_bbox": [
+        662.5115356445312,
+        64.520751953125,
+        679.2305908203125,
+        75.5710678100586
+      ]
+    },
+    {
+      "line_number": 2,
+      "impa_code": "",
+      "description": "SOAP TOILET CAMAY 85GRM (IMPA 55-02-56) BAR SOAP",
+      "quantity": 150.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71212768554688,
+        91.400634765625,
+        319.8790283203125,
+        102.4509506225586
+      ],
+      "qty_bbox": [
+        334.6800537109375,
+        91.400634765625,
+        351.4514465332031,
+        102.4509506225586
+      ],
+      "unit_bbox": [
+        353.8846740722656,
+        91.400634765625,
+        370.6036682128906,
+        102.4509506225586
+      ]
+    },
+    {
+      "line_number": 3,
+      "impa_code": "",
+      "description": "SOAP LIQUID 800CC FOR GALLEY (IMPA 55-01-41) DISH WASHING LIQUID",
+      "quantity": 50.0,
+      "unit": "BTL",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71214294433594,
+        118.1605224609375,
+        393.6824951171875,
+        129.21083068847656
+      ],
+      "qty_bbox": [
+        410.99176025390625,
+        118.1605224609375,
+        422.2413330078125,
+        129.21083068847656
+      ],
+      "unit_bbox": [
+        424.674560546875,
+        118.1605224609375,
+        440.71728515625,
+        129.21083068847656
+      ]
+    },
+    {
+      "line_number": 4,
+      "impa_code": "",
+      "description": "SOAP LIQUID TEEPOL 18KGS (IMPA 55-01-43) ALL PURPOSE CLEANER",
+      "quantity": 4.0,
+      "unit": "CAN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71214294433594,
+        145.0404052734375,
+        374.27734375,
+        156.09071350097656
+      ],
+      "qty_bbox": [
+        386.6275939941406,
+        145.0404052734375,
+        392.2353515625,
+        156.09071350097656
+      ],
+      "unit_bbox": [
+        394.6685791015625,
+        145.0404052734375,
+        414.05572509765625,
+        156.09071350097656
+      ]
+    },
+    {
+      "line_number": 5,
+      "impa_code": "",
+      "description": "CLEANSER TOILET BOWL, HARPIC 500GRM (IMPA 55-03-07) TOILET CLEANER",
+      "quantity": 12.0,
+      "unit": "BTL",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71212768554688,
+        171.9202880859375,
+        408.58831787109375,
+        182.97059631347656
+      ],
+      "qty_bbox": [
+        421.0585632324219,
+        171.9202880859375,
+        432.1881408691406,
+        182.97059631347656
+      ],
+      "unit_bbox": [
+        434.7413635253906,
+        171.9202880859375,
+        450.6640930175781,
+        182.97059631347656
+      ]
+    },
+    {
+      "line_number": 6,
+      "impa_code": "",
+      "description": "BRUSH SWEEPING SOFT BRISTLE, W300MM WITH LONG HANDLE (IMPA 51-06-23) BROOM",
+      "quantity": 30.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71211242675781,
+        198.8001708984375,
+        471.343017578125,
+        209.85047912597656
+      ],
+      "qty_bbox": [
+        496.1979675292969,
+        198.8001708984375,
+        507.4475402832031,
+        209.85047912597656
+      ],
+      "unit_bbox": [
+        509.8807067871094,
+        198.8001708984375,
+        526.4796752929688,
+        209.85047912597656
+      ]
+    },
+    {
+      "line_number": 7,
+      "impa_code": "",
+      "description": "BLEACHING WATER FOR LAUNDRY, 600ML BLEACHING WATER FOR LAUNDRY (IMPA 55-01-20) BLEACHING WATER FOR LAUNDRY",
+      "quantity": 10.0,
+      "unit": "BTL",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71209716796875,
+        225.68017578125,
+        644.9846801757812,
+        236.73048400878906
+      ],
+      "qty_bbox": [
+        664.9080200195312,
+        225.68017578125,
+        676.0375366210938,
+        236.73048400878906
+      ],
+      "unit_bbox": [
+        678.5907592773438,
+        225.68017578125,
+        694.5133666992188,
+        236.73048400878906
+      ]
+    },
+    {
+      "line_number": 8,
+      "impa_code": "",
+      "description": "LAUNDRY SOFTENER 2.5LTR LAUNDRY SOFTENER (IMPA 55-01-25) LAUNDRY SOFTENER",
+      "quantity": 10.0,
+      "unit": "BTL",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.5920639038086,
+        252.440185546875,
+        456.96160888671875,
+        263.4905090332031
+      ],
+      "qty_bbox": [
+        481.78765869140625,
+        252.440185546875,
+        493.0372314453125,
+        263.4905090332031
+      ],
+      "unit_bbox": [
+        495.47039794921875,
+        252.440185546875,
+        511.39306640625,
+        263.4905090332031
+      ]
+    },
+    {
+      "line_number": 9,
+      "impa_code": "",
+      "description": "SCOTCH BRITE 3M SCRUBBING, SPONGE LARGE (IMPA 17-40-73) SPONGE ACE",
+      "quantity": 50.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        66.71206665039062,
+        279.32012939453125,
+        414.0120849609375,
+        290.3704528808594
+      ],
+      "qty_bbox": [
+        446.4005432128906,
+        279.32012939453125,
+        457.5301208496094,
+        290.3704528808594
+      ],
+      "unit_bbox": [
+        459.9633483886719,
+        279.32012939453125,
+        476.6823425292969,
+        290.3704528808594
+      ]
+    },
+    {
+      "line_number": 10,
+      "impa_code": "",
+      "description": "BUTCHER'S KNIFE CARBON STEEL, BLADE 210MM BUTCHER'S KNIFE (IMPA 17-23-21) BUTCHER'S KNIFE",
+      "quantity": 3.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31550598144531,
+        306.20013427734375,
+        525.1211547851562,
+        317.2504577636719
+      ],
+      "qty_bbox": [
+        535.19873046875,
+        306.20013427734375,
+        540.8064575195312,
+        317.2504577636719
+      ],
+      "unit_bbox": [
+        543.2396850585938,
+        306.20013427734375,
+        559.8386840820312,
+        317.2504577636719
+      ]
+    },
+    {
+      "line_number": 11,
+      "impa_code": "",
+      "description": "BUTCHER'S KNIFE CARBON STEEL, BLADE 240MM BUTCHER'S KNIFE (IMPA 17-23-22) BUTCHER'S KNIFE",
+      "quantity": 3.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31549072265625,
+        333.08013916015625,
+        525.1211547851562,
+        344.1304626464844
+      ],
+      "qty_bbox": [
+        535.19873046875,
+        333.08013916015625,
+        540.8064575195312,
+        344.1304626464844
+      ],
+      "unit_bbox": [
+        543.2396850585938,
+        333.08013916015625,
+        559.8386840820312,
+        344.1304626464844
+      ]
+    },
+    {
+      "line_number": 12,
+      "impa_code": "",
+      "description": "FISH SHEARS 200MM LENGTH FISH SHEARS (IMPA 17-23-70) FISH SHEARS",
+      "quantity": 2.0,
+      "unit": "PRS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31549072265625,
+        359.96014404296875,
+        395.6669616699219,
+        371.0104675292969
+      ],
+      "qty_bbox": [
+        428.0140075683594,
+        359.96014404296875,
+        433.62176513671875,
+        371.0104675292969
+      ],
+      "unit_bbox": [
+        436.05499267578125,
+        359.96014404296875,
+        452.8965759277344,
+        371.0104675292969
+      ]
+    },
+    {
+      "line_number": 13,
+      "impa_code": "",
+      "description": "WIRE WHIP STAINLESS STEEL, 240MM OVERALL WIRE WHIP (IMPA 17-25-71) WIRE WHIP",
+      "quantity": 2.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.19550323486328,
+        386.72015380859375,
+        464.01611328125,
+        397.7704772949219
+      ],
+      "qty_bbox": [
+        473.8988342285156,
+        386.72015380859375,
+        479.506591796875,
+        397.7704772949219
+      ],
+      "unit_bbox": [
+        481.9397888183594,
+        386.72015380859375,
+        498.6587829589844,
+        397.7704772949219
+      ]
+    },
+    {
+      "line_number": 14,
+      "impa_code": "",
+      "description": "CHEESE GRATER STAINLESS STEEL, 4 SIDE CUT 60X90X204MM CHEESE GRATER (IMPA 17-28-49) CHEESE GRATER",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31552124023438,
+        413.60009765625,
+        568.5626831054688,
+        424.6504211425781
+      ],
+      "qty_bbox": [
+        583.43212890625,
+        413.60009765625,
+        589.0398559570312,
+        424.6504211425781
+      ],
+      "unit_bbox": [
+        591.4730834960938,
+        413.60009765625,
+        608.192138671875,
+        424.6504211425781
+      ]
+    },
+    {
+      "line_number": 15,
+      "impa_code": "",
+      "description": "PLASTIC BAG TRANSPARENT, 800X900MM 10'S PLASTIC BAG TRANSPARENT (IMPA 17-41-75) PLASTIC BAG TRANSPARENT",
+      "quantity": 30.0,
+      "unit": "PKT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.19652557373047,
+        440.4801025390625,
+        609.7186279296875,
+        451.5304260253906
+      ],
+      "qty_bbox": [
+        629.5220336914062,
+        440.4801025390625,
+        640.7715454101562,
+        451.5304260253906
+      ],
+      "unit_bbox": [
+        643.2047729492188,
+        440.4801025390625,
+        660.1209716796875,
+        451.5304260253906
+      ]
+    },
+    {
+      "line_number": 16,
+      "impa_code": "",
+      "description": "MIXING (IMPA 17-21-61) BOWL",
+      "quantity": 4.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.19649505615234,
+        467.360107421875,
+        208.18270874023438,
+        478.4104309082031
+      ],
+      "qty_bbox": [
+        240.48207092285156,
+        467.360107421875,
+        246.08981323242188,
+        478.4104309082031
+      ],
+      "unit_bbox": [
+        248.51979064941406,
+        467.360107421875,
+        265.1187744140625,
+        478.4104309082031
+      ]
+    },
+    {
+      "line_number": 17,
+      "impa_code": "",
+      "description": "BASKET ROUND STAINLESS STEEL, 400MM DIAM (IMPA 17-32-77) VEGETABLE STRAINER",
+      "quantity": 4.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31649780273438,
+        494.2401123046875,
+        460.44134521484375,
+        505.2904357910156
+      ],
+      "qty_bbox": [
+        477.82989501953125,
+        494.2401123046875,
+        483.4376525878906,
+        505.2904357910156
+      ],
+      "unit_bbox": [
+        485.8708801269531,
+        494.2401123046875,
+        502.5898742675781,
+        505.2904357910156
+      ]
+    },
+    {
+      "line_number": 18,
+      "impa_code": "",
+      "description": "FLOOR WAX FAST (IMPA 55-05-05) STRIPPER",
+      "quantity": 4.0,
+      "unit": "CAN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31651306152344,
+        521.0001220703125,
+        266.6347351074219,
+        532.0504150390625
+      ],
+      "qty_bbox": [
+        284.03619384765625,
+        521.0001220703125,
+        289.6439514160156,
+        532.0504150390625
+      ],
+      "unit_bbox": [
+        292.0771789550781,
+        521.0001220703125,
+        311.46435546875,
+        532.0504150390625
+      ]
+    },
+    {
+      "line_number": 19,
+      "impa_code": "",
+      "description": "DISPENSER FOIL FOR 500MM FOIL, STAINLESS STEEL 555X210X175MM DISPENSER FOIL (IMPA 17-43-72) DISPENSER FOIL",
+      "quantity": 20.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.19652557373047,
+        547.880126953125,
+        606.550048828125,
+        558.930419921875
+      ],
+      "qty_bbox": [
+        623.9742431640625,
+        547.880126953125,
+        635.103759765625,
+        558.930419921875
+      ],
+      "unit_bbox": [
+        637.5369873046875,
+        547.880126953125,
+        654.2560424804688,
+        558.930419921875
+      ]
+    },
+    {
+      "line_number": 20,
+      "impa_code": "",
+      "description": "SPRING CLAMP (IMPA 17-42-75) MOP",
+      "quantity": 20.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31658935546875,
+        574.7600708007812,
+        236.13182067871094,
+        585.8103637695312
+      ],
+      "qty_bbox": [
+        246.01458740234375,
+        574.7600708007812,
+        257.1441650390625,
+        585.8103637695312
+      ],
+      "unit_bbox": [
+        259.6973571777344,
+        574.7600708007812,
+        276.27606201171875,
+        585.8103637695312
+      ]
+    },
+    {
+      "line_number": 21,
+      "impa_code": "",
+      "description": "FLOOR WAX FINISH SELF SHINING, JOHNSON IMPRESS COAT 18LTR FLOOR WAX (IMPA 55-05-42) FLOOR WAX",
+      "quantity": 4.0,
+      "unit": "CAN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        67.31660461425781,
+        601.6400756835938,
+        556.0376586914062,
+        612.6903686523438
+      ],
+      "qty_bbox": [
+        558.4558715820312,
+        601.6400756835938,
+        564.0635986328125,
+        612.6903686523438
+      ],
+      "unit_bbox": [
+        566.6395263671875,
+        601.6400756835938,
+        586.0267333984375,
+        612.6903686523438
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "608586",
+      "description": "",
+      "quantity": 608586.0,
+      "unit": "PR",
+      "impa_bbox": [
+        360.5965270996094,
+        709.2002563476562,
+        393.7279357910156,
+        829.4462280273438
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        360.5965270996094,
+        709.2002563476562,
+        393.7279357910156,
+        829.4462280273438
+      ],
+      "unit_bbox": [
+        223.20480346679688,
+        709.2002563476562,
+        278.1762390136719,
+        829.4462280273438
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550141",
+      "description": "BRIGHTMAX DISHWASHING LIQUID (1",
+      "quantity": 0,
+      "unit": "LTR",
+      "impa_bbox": [
+        237.36912536621094,
+        849.128173828125,
+        267.39312744140625,
+        861.4131469726562
+      ],
+      "desc_bbox": [
+        269.869140625,
+        849.128173828125,
+        433.3701477050781,
+        861.4131469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        435.869140625,
+        849.128173828125,
+        455.86712646484375,
+        861.4131469726562
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550143",
+      "description": "BRIGHTMAX MULTIPURPOSE DETERGENT (18 LTRS) @",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        237.36912536621094,
+        861.378173828125,
+        267.39312744140625,
+        873.6631469726562
+      ],
+      "desc_bbox": [
+        269.869140625,
+        861.378173828125,
+        510.504150390625,
+        873.6631469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        513.0191040039062,
+        861.378173828125,
+        563.0411987304688,
+        873.6631469726562
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550307",
+      "description": "BRIGHTMAX TOILET",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        237.36912536621094,
+        873.628173828125,
+        267.39312744140625,
+        885.9131469726562
+      ],
+      "desc_bbox": [
+        269.869140625,
+        873.628173828125,
+        357.3781433105469,
+        885.9131469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        359.869140625,
+        873.628173828125,
+        402.3760681152344,
+        885.9131469726562
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550120",
+      "description": "BRIGHTMAX LIQUID BLEACH (1",
+      "quantity": 0,
+      "unit": "LTR",
+      "impa_bbox": [
+        237.36912536621094,
+        885.878173828125,
+        267.39312744140625,
+        898.1631469726562
+      ],
+      "desc_bbox": [
+        269.869140625,
+        885.878173828125,
+        404.8701477050781,
+        898.1631469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        407.369140625,
+        885.878173828125,
+        427.36712646484375,
+        898.1631469726562
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550125",
+      "description": "BRIGHTMAX FABRIC SOFTENER (2",
+      "quantity": 0,
+      "unit": "LTR",
+      "impa_bbox": [
+        237.36912536621094,
+        898.128173828125,
+        267.39312744140625,
+        910.4131469726562
+      ],
+      "desc_bbox": [
+        269.869140625,
+        898.128173828125,
+        420.8701477050781,
+        910.4131469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        423.369140625,
+        898.128173828125,
+        449.3701171875,
+        910.4131469726562
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550505",
+      "description": "BRIGHTMAX FLOOR WAX STRIPPER (18 LTR) @",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        242.36912536621094,
+        910.378173828125,
+        272.39312744140625,
+        922.6631469726562
+      ],
+      "desc_bbox": [
+        274.869140625,
+        910.378173828125,
+        482.004150390625,
+        922.6631469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        484.51910400390625,
+        910.378173828125,
+        539.5451049804688,
+        922.6631469726562
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550542",
+      "description": "BRIGHTMAX FLOOR WAX (18 LTR) @",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        242.36912536621094,
+        922.628173828125,
+        272.39312744140625,
+        934.9131469726562
+      ],
+      "desc_bbox": [
+        274.869140625,
+        922.628173828125,
+        434.504150390625,
+        934.9131469726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        437.01910400390625,
+        922.628173828125,
+        492.0450744628906,
+        934.9131469726562
+      ]
+    }
+  ],
+  "raw_text": "Please quote\n1          WRAPPING FOIL CELLOPHANE, 450MMX600MTR WRAPPING FOIL CELLOPHANE (IMPA 17-42-09) WRAPPING FOIL CELLOPHANE      20 PCS\n2          SOAP TOILET CAMAY 85GRM (IMPA 55-02-56) BAR SOAP      150 PCS\n3          SOAP LIQUID 800CC FOR GALLEY (IMPA 55-01-41) DISH WASHING LIQUID       50 BTL\n4          SOAP LIQUID TEEPOL 18KGS (IMPA 55-01-43) ALL PURPOSE CLEANER     4 CAN\n5          CLEANSER TOILET BOWL, HARPIC 500GRM (IMPA 55-03-07) TOILET CLEANER     12 BTL\n6          BRUSH SWEEPING SOFT BRISTLE, W300MM WITH LONG HANDLE (IMPA 51-06-23) BROOM          30 PCS\n7          BLEACHING WATER FOR LAUNDRY, 600ML BLEACHING WATER FOR LAUNDRY (IMPA 55-01-20) BLEACHING WATER FOR LAUNDRY        10 BTL\n8          LAUNDRY SOFTENER 2.5LTR LAUNDRY SOFTENER (IMPA 55-01-25) LAUNDRY SOFTENER          10 BTL\n9          SCOTCH BRITE 3M SCRUBBING, SPONGE LARGE (IMPA 17-40-73) SPONGE ACE             50 PCS\n10        BUTCHER'S KNIFE CARBON STEEL, BLADE 210MM BUTCHER'S KNIFE (IMPA 17-23-21) BUTCHER'S KNIFE    3 PCS\n11        BUTCHER'S KNIFE CARBON STEEL, BLADE 240MM BUTCHER'S KNIFE (IMPA 17-23-22) BUTCHER'S KNIFE    3 PCS\n12        FISH SHEARS 200MM LENGTH FISH SHEARS (IMPA 17-23-70) FISH SHEARS             2 PRS\n13        WIRE WHIP STAINLESS STEEL, 240MM OVERALL WIRE WHIP (IMPA 17-25-71) WIRE WHIP    2 PCS\n14        CHEESE GRATER STAINLESS STEEL, 4 SIDE CUT 60X90X204MM CHEESE GRATER (IMPA 17-28-49) CHEESE GRATER      1 PCS\n15        PLASTIC BAG TRANSPARENT, 800X900MM 10'S PLASTIC BAG TRANSPARENT (IMPA 17-41-75) PLASTIC BAG TRANSPARENT        30 PKT\n16        MIXING (IMPA 17-21-61) BOWL             4 PCS\n17        BASKET ROUND STAINLESS STEEL, 400MM DIAM (IMPA 17-32-77) VEGETABLE STRAINER       4 PCS\n18        FLOOR WAX FAST (IMPA 55-05-05) STRIPPER       4 CAN\n19        DISPENSER FOIL FOR 500MM FOIL, STAINLESS STEEL 555X210X175MM DISPENSER FOIL (IMPA 17-43-72) DISPENSER FOIL       20 PCS\n20        SPRING CLAMP (IMPA 17-42-75) MOP    20 PCS\n21        FLOOR WAX FINISH SELF SHINING, JOHNSON IMPRESS COAT 18LTR FLOOR WAX (IMPA 55-05-42) FLOOR WAX 4 CAN\nRegards\nAngela lau\nRICHSHORE MARINE SUPPLIES PTE LTD\nRICHSHORE MARINE SUPPLIES PTE LTD\nRICHSHORE MARINE SUPPLIES PTE LTD\nRICHSHORE MARINE SUPPLIES PTE LTD\n48 Toh Guan Road East #02-119/120 Enterprise Hub Singapore 608586\nTel: (65) 6896 7761 DID: (65) 6594 1347 Fax: (65) 6316 1978\nEmail:\nangelalau@richshore.com\nWebsite:\nwww.richshore.com\nOFFER:\nNO. 3 550141 BRIGHTMAX DISHWASHING LIQUID (1 LTR) @ S$1.20/BOT\nNO. 4 550143 BRIGHTMAX MULTIPURPOSE DETERGENT (18 LTRS) @ S$8.50/CAN\nNO. 5 550307 BRIGHTMAX TOILET CLEANER (500ML) @ S$1.10/BOT\nNO. 7 550120 BRIGHTMAX LIQUID BLEACH (1 LTR) @ S$1.00/BOT\nNO. 8 550125 BRIGHTMAX FABRIC SOFTENER (2 LTRS) @ S$2.50/BOT\nNO. 18 550505 BRIGHTMAX FLOOR WAX STRIPPER (18 LTR) @ S$32.00/CAN\nNO. 21 550542 BRIGHTMAX FLOOR WAX (18 LTR) @ S$45.00/CAN\nSEPTEMBER 28, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

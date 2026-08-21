@@ -1,0 +1,494 @@
+{
+  "filename": "ANCHOR MARINE(0207MB)(1)-CHLOE.pdf",
+  "num_pages": 2,
+  "customer_name": "ANCHOR",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "000.55013300 DETERGENT HEAVY DUTY ALVAKRAFT 25KGS G",
+      "quantity": 4.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        78.4800033569336,
+        167.81944274902344,
+        475.919921875,
+        181.2760467529297
+      ],
+      "qty_bbox": [
+        517.7999877929688,
+        167.81944274902344,
+        523.3922119140625,
+        181.2760467529297
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 2,
+      "impa_code": "",
+      "description": "000.19010100 ORDINARY Z",
+      "quantity": 24.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        94.80000305175781,
+        194.69944763183594,
+        474.1220397949219,
+        208.1560516357422
+      ],
+      "qty_bbox": [
+        512.1599731445312,
+        194.69944763183594,
+        523.387451171875,
+        208.1560516357422
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 3,
+      "impa_code": "",
+      "description": "BROOMCOIRSHORT",
+      "quantity": 0.510807,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        221.57945251464844,
+        474.02276611328125,
+        235.0360565185547
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        221.57945251464844,
+        158.90744018554688,
+        235.0360565185547
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 4,
+      "impa_code": "",
+      "description": "EYEWEARPROTECTIVE",
+      "quantity": 0.311061,
+      "unit": "PR",
+      "impa_bbox": null,
+      "desc_bbox": null,
+      "qty_bbox": [
+        94.80000305175781,
+        248.33946228027344,
+        158.90744018554688,
+        261.79608154296875
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 5,
+      "impa_code": "",
+      "description": "EARPLUGSILICONERUBBER",
+      "quantity": 0.331157,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        176.63999938964844,
+        275.21942138671875,
+        474.02276611328125,
+        288.676025390625
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        275.21942138671875,
+        158.90744018554688,
+        288.676025390625
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 6,
+      "impa_code": "",
+      "description": "WHEELCUT-OFFRESINOID",
+      "quantity": 0.614857,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        302.09942626953125,
+        474.02276611328125,
+        315.5560302734375
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        302.09942626953125,
+        158.90744018554688,
+        315.5560302734375
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 7,
+      "impa_code": "",
+      "description": "RULECONVEXSTEEL",
+      "quantity": 0.650827,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        328.9794616699219,
+        474.02276611328125,
+        342.4360656738281
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        328.9794616699219,
+        158.90744018554688,
+        342.4360656738281
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 8,
+      "impa_code": "",
+      "description": "ATRRESTERFLASHBACKFOR",
+      "quantity": 0.850311,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        355.85943603515625,
+        474.02276611328125,
+        369.3160400390625
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        355.85943603515625,
+        158.90744018554688,
+        369.3160400390625
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 9,
+      "impa_code": "",
+      "description": "ATRRESTERFLASHBACKFOR",
+      "quantity": 0.850312,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        176.63999938964844,
+        382.61944580078125,
+        474.02276611328125,
+        396.0760498046875
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        382.61944580078125,
+        158.90744018554688,
+        396.0760498046875
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 10,
+      "impa_code": "",
+      "description": "WELDERGASLIGHTER",
+      "quantity": 0.850286,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        176.63999938964844,
+        409.49945068359375,
+        474.02276611328125,
+        422.9560546875
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        409.49945068359375,
+        158.90744018554688,
+        422.9560546875
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 11,
+      "impa_code": "",
+      "description": "000.85060100 ELECTRODE B-1 2.6MM 5KG FOR MILD STEEL T",
+      "quantity": 20.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        94.80000305175781,
+        436.37945556640625,
+        474.33160400390625,
+        449.8360595703125
+      ],
+      "qty_bbox": [
+        512.1599731445312,
+        436.37945556640625,
+        523.387451171875,
+        449.8360595703125
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 12,
+      "impa_code": "",
+      "description": "000.85060200 ELECTRODE B-1 3.2MM 5KG FOR MILD STEEL T",
+      "quantity": 40.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        94.80000305175781,
+        463.25946044921875,
+        474.33160400390625,
+        476.716064453125
+      ],
+      "qty_bbox": [
+        512.1599731445312,
+        463.25946044921875,
+        523.387451171875,
+        476.716064453125
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 13,
+      "impa_code": "",
+      "description": "SPAREPLATEFORARC",
+      "quantity": 0.851143,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        490.0194396972656,
+        474.02276611328125,
+        503.4760437011719
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        490.0194396972656,
+        158.90744018554688,
+        503.4760437011719
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 14,
+      "impa_code": "",
+      "description": "WELDERGLOVESFIVE",
+      "quantity": 0.851163,
+      "unit": "PR",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        516.8994750976562,
+        474.02276611328125,
+        530.3560791015625
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        516.8994750976562,
+        158.90744018554688,
+        530.3560791015625
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 15,
+      "impa_code": "",
+      "description": "SPECTACLESAFETYANTI-",
+      "quantity": 0.851113,
+      "unit": "PR",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        543.7794799804688,
+        474.02276611328125,
+        557.236083984375
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        543.7794799804688,
+        158.90744018554688,
+        557.236083984375
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 16,
+      "impa_code": "",
+      "description": "SPECTACLESAFETYANTI-",
+      "quantity": 0.851114,
+      "unit": "PR",
+      "impa_bbox": null,
+      "desc_bbox": [
+        468.9599914550781,
+        570.6594848632812,
+        474.02276611328125,
+        584.1160888671875
+      ],
+      "qty_bbox": [
+        94.80000305175781,
+        570.6594848632812,
+        158.90744018554688,
+        584.1160888671875
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 17,
+      "impa_code": "",
+      "description": "000.59103100 100MM AC220V 1-PHASE T",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        94.80000305175781,
+        597.5394287109375,
+        523.3922119140625,
+        610.9960327148438
+      ],
+      "qty_bbox": [
+        517.7999877929688,
+        597.5394287109375,
+        523.3922119140625,
+        610.9960327148438
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 18,
+      "impa_code": "",
+      "description": "REPLACEABLEHEADFOR",
+      "quantity": 0.174272,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": null,
+      "qty_bbox": [
+        94.80000305175781,
+        624.2994384765625,
+        158.90744018554688,
+        637.7560424804688
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 19,
+      "impa_code": "",
+      "description": "000.81267200 SILICONE GASKET 300CC B",
+      "quantity": 10.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        94.80000305175781,
+        651.179443359375,
+        474.9602966308594,
+        664.6360473632812
+      ],
+      "qty_bbox": [
+        512.1599731445312,
+        651.179443359375,
+        523.387451171875,
+        664.6360473632812
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 20,
+      "impa_code": "",
+      "description": "000.85074300 2.5KG STEEL T",
+      "quantity": 6.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        94.80000305175781,
+        678.0594482421875,
+        474.33160400390625,
+        691.5160522460938
+      ],
+      "qty_bbox": [
+        517.7999877929688,
+        678.0594482421875,
+        523.3922119140625,
+        691.5160522460938
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "629594",
+      "description": "",
+      "quantity": 629594.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        183.6300048828125,
+        139.0194549560547,
+        217.04095458984375,
+        152.47605895996094
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        183.6300048828125,
+        139.0194549560547,
+        217.04095458984375,
+        152.47605895996094
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "550133",
+      "description": "BRIGHTMAX DETERGENT POWDER (25",
+      "quantity": 0,
+      "unit": "KG",
+      "impa_bbox": [
+        158.49256896972656,
+        297.30914306640625,
+        188.5165557861328,
+        309.5941162109375
+      ],
+      "desc_bbox": [
+        190.99256896972656,
+        297.30914306640625,
+        360.99755859375,
+        309.5941162109375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        363.4925537109375,
+        297.30914306640625,
+        379.49456787109375,
+        309.5941162109375
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "812672",
+      "description": "GREY RTV SILICONE (310ML) @",
+      "quantity": 0,
+      "unit": "PIECE",
+      "impa_bbox": [
+        163.49256896972656,
+        309.5091552734375,
+        193.5165557861328,
+        321.79412841796875
+      ],
+      "desc_bbox": [
+        195.99256896972656,
+        309.5091552734375,
+        334.1275634765625,
+        321.79412841796875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        336.642578125,
+        309.5091552734375,
+        399.6785583496094,
+        321.79412841796875
+      ]
+    }
+  ],
+  "raw_text": "Good day!\nPlease quote for below item:\nSe\nq\nItem\nDescription\nInfo\nSpecial\nInfo\nUn\nit\nQuant\nity\n1\n000.55013300\nDETERGENT HEAVY DUTY\nALVAKRAFT 25KGS\nBA\nG\n4\n2\n000.19010100\nGLOVES WORKING COTTON\nORDINARY\nDO\nZ\n24\n3\n000.51080700\nBROOM COIR SHORT\nHANDLED\nPC\nS\n6\n4\n000.31106100\nEYEWEAR PROTECTIVE\nCLEAR MSA\nF/PRESCRIPTION\nGLASS 10008175\nPR\nS\n6\n5\n000.33115700\nEAR PLUG SILICONE RUBBER\nCORDED FOR HI\nPITCH NOISE\nPC\nS\n25\n6\n000.61485700\nWHEEL CUT-OFF RESINOID\nGRAIN36\n100X1.5X12.7MM\n4300MTR/MIN\nPC\nS\n100\n7\n000.65082700\nRULE CONVEX STEEL\nMETRIC&INCH\n3.5MTR/12'\nPC\nS\n2\n8\n000.85031100\nATRRESTER FLASHBACK FOR\nOX\nG-1\nPC\nS\n2\n9\n000.85031200\nATRRESTER FLASHBACK FOR\nAC\nG-2\nPC\nS\n2\n10\n000.85028600\nWELDER GAS LIGHTER\nFRICTION TYPE\nPC\nS\n2\n11\n000.85060100\nELECTRODE B-1 2.6MM 5KG\nFOR MILD STEEL\nPK\nT\n20\n12\n000.85060200\nELECTRODE B-1 3.2MM 5KG\nFOR MILD STEEL\nPK\nT\n40\n13\n000.85114300\nSPARE PLATE FOR ARC\nWELDING\n105X50X3MM\nNO.10 DARK GREEN\nPC\nS\n20\n14\n000.85116300\nWELDER GLOVES FIVE\nFINGERS\nPR\nS\n10\n15\n000.85111300\nSPECTACLE SAFETY ANTI-\nSCRATCH\nANTI-FOG CLEAR\nPR\nS\n10\n16\n000.85111400\nSPECTACLE SAFETY ANTI-\nSCRATCH\nANTI-FOG IR SHADE\n5\nPR\nS\n10\n17\n000.59103100\nGRINDER ANGLE ELECTRIC\n100MM\nAC220V 1-PHASE\nSE\nT\n1\n18\n000.17427200\nREPLACEABLE HEAD FOR\nYACHT MOP\nPC\nS\n24\n19\n000.81267200\nSILICONE GASKET 300CC\nTU\nB\n10\n20\n000.85074300\nELECTRODE 309-R 3.2MM\n2.5KG\nFOR STAINLESS\nSTEEL\nPK\nT\n6\nYour prompt response will be highly appreciated.\n\nBest regards,\nChloe\n(Purchasing department)\nAnchor Marine Supplies Pte Ltd\n126 Gul Circle Singapore 629594\nTel: 6863 5033, EXT: 510\nOFFER:\nNo. 1 550133 BRIGHTMAX DETERGENT POWDER (25 KG) @ S$15.40/BAG\nNo. 19 812672 GREY RTV SILICONE (310ML) @ S$11.00/PIECE\nJULY 02, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

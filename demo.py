@@ -26,7 +26,7 @@ def main():
 
     # Configuration
     pricebook_path = "Sample Pricebook Rev 1.xlsx"
-    pdf_path = "SINWA(0107PP)(9)-DERRICK.pdf"
+    pdf_path = "data/raw_pdfs/SINWA(0107PP)(9)-DERRICK.pdf"
 
     # Check files exist
     if not Path(pricebook_path).exists():
@@ -35,7 +35,7 @@ def main():
 
     if not Path(pdf_path).exists():
         # Try the other PDF
-        pdf_path = "SINWA(0507MB)(11)-VK.pdf"
+        pdf_path = "data/raw_pdfs/SINWA(0507MB)(11)-VK.pdf"
         if not Path(pdf_path).exists():
             print("Error: No sample PDF found")
             sys.exit(1)
@@ -78,8 +78,8 @@ def main():
             print(f"\n  [{req.get('impa')}] {req.get('description', '')[:45]}...")
             print(f"    -> Matched: {matched.get('internal_code')} - "
                   f"{matched.get('internal_description', '')[:35]}")
-            print(f"    -> {req.get('quantity')} x ${item.get('unit_price', 0):.2f} = "
-                  f"${item.get('total_price', 0):.2f}")
+            print(f"    -> {req.get('quantity')} x ${(item.get('unit_price') or 0):.2f} = "
+                  f"${(item.get('total_price') or 0):.2f}")
 
     # Show similar matches
     similar_matches = [i for i in result.quotation.get('line_items', [])

@@ -199,6 +199,20 @@ python scripts/train_matching.py \
     --epochs 5
 ```
 
+### Step 6: Process RFQs With Trained Models
+
+Run batch processing on your RFQs to generate quotation outputs:
+
+```bash
+python scripts/process_rfq.py \
+  --pdf "data/raw_pdfs/" \
+  --pricebook "Sample Pricebook Rev 1.xlsx" \
+  --batch \
+  --output "data/processed/"
+```
+
+Generated result files will be saved in `data/processed/`.
+
 ## Configuration
 
 Edit `config/config.yaml` to customize:

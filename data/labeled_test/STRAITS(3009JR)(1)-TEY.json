@@ -1,0 +1,141 @@
+{
+  "filename": "STRAITS(3009JR)(1)-TEY.pdf",
+  "num_pages": 1,
+  "customer_name": "STRAITS",
+  "line_items": [
+    {
+      "line_number": 55,
+      "impa_code": "",
+      "description": "SPRING CLAMP MOP HEAD ONLY 17-42-77",
+      "quantity": 50.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        65.04203033447266,
+        170.0938262939453,
+        514.7041015625,
+        180.06317138671875
+      ],
+      "qty_bbox": [
+        550.44580078125,
+        170.0938262939453,
+        560.546630859375,
+        180.06317138671875
+      ],
+      "unit_bbox": [
+        586.568359375,
+        170.0938262939453,
+        601.5906372070312,
+        180.06317138671875
+      ]
+    },
+    {
+      "line_number": 56,
+      "impa_code": "",
+      "description": "SPRING CLAMP MOP HANDLE ONLY 17-42-76",
+      "quantity": 10.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        65.04203033447266,
+        186.2938995361328,
+        514.7041015625,
+        196.26324462890625
+      ],
+      "qty_bbox": [
+        550.44580078125,
+        186.2938995361328,
+        560.546630859375,
+        196.26324462890625
+      ],
+      "unit_bbox": [
+        586.568359375,
+        186.2938995361328,
+        601.5906372070312,
+        196.26324462890625
+      ]
+    },
+    {
+      "line_number": 61,
+      "impa_code": "",
+      "description": "SOFT SOAP (CONTOUR ORANGE) 18 KGS 55 01 28",
+      "quantity": 4.0,
+      "unit": "TIN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        65.04203033447266,
+        202.61378479003906,
+        513.8656616210938,
+        212.5831298828125
+      ],
+      "qty_bbox": [
+        552.9673461914062,
+        202.61378479003906,
+        558.0265502929688,
+        212.5831298828125
+      ],
+      "unit_bbox": [
+        587.2882690429688,
+        202.61378479003906,
+        601.0519409179688,
+        212.5831298828125
+      ]
+    },
+    {
+      "line_number": 62,
+      "impa_code": "",
+      "description": "PLASTIC BAGS (FOR GARBAGE DISPOSAL) BLACK 30'X34' 17 41 69",
+      "quantity": 10.0,
+      "unit": "PKT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        65.04203033447266,
+        218.9337921142578,
+        513.8656616210938,
+        228.90313720703125
+      ],
+      "qty_bbox": [
+        550.4473876953125,
+        218.9337921142578,
+        560.5482177734375,
+        228.90313720703125
+      ],
+      "unit_bbox": [
+        586.5699462890625,
+        218.9337921142578,
+        601.75830078125,
+        228.90313720703125
+      ]
+    },
+    {
+      "line_number": 63,
+      "impa_code": "",
+      "description": "CLOTH SCISSORS 61-18-43",
+      "quantity": 2.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        65.04203033447266,
+        235.25379943847656,
+        514.7041015625,
+        245.22314453125
+      ],
+      "qty_bbox": [
+        552.9658203125,
+        235.25379943847656,
+        558.0250244140625,
+        245.22314453125
+      ],
+      "unit_bbox": [
+        586.5667724609375,
+        235.25379943847656,
+        601.5890502929688,
+        245.22314453125
+      ]
+    }
+  ],
+  "raw_text": "STRAITS MARINE (RFQ) MARKING\n:- SQ3135\nDear Sir/Madam\nWe kindly request you to submit quotation for above marking for the below list of item.\nLIST OF ITEM(FILL IN PRICE & REMARK INSIDE COLUM)\n55\nSPRING CLAMP MOP HEAD ONLY\n17-42-77\n50\nPCS\n56\nSPRING CLAMP MOP HANDLE  ONLY\n17-42-76\n10\nPCS\n61\nSOFT SOAP (CONTOUR ORANGE) 18 KGS\n55 01 28\n4\nTIN\n62\nPLASTIC BAGS (FOR GARBAGE DISPOSAL) BLACK 30'X34'\n17 41 69\n10\nPKT\n63\nCLOTH SCISSORS\n61-18-43\n2\nPCS\nWe are looking forward to receiving your quotation asap.\nHAVE A NICE DAY^^\nREGARDS\nTEY\nT:\n+65 6472 1241\nE:\nship@straitsmarinesupply.com\nOFFER:\nNO. 61 550128 BRIGHTMAX LIQUID CLEANER (20 LTRS) @ S$16.00/CAN\nSEPTEMBER 29, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

@@ -1,0 +1,99 @@
+{
+  "filename": "LEADER(1801LG)(1)-YI THING.pdf",
+  "num_pages": 1,
+  "customer_name": "LEADER",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "450811",
+      "description": "\uff3bENG\uff3d ZINC SPRAY 400 ML TIN 400 ML ***** HEAT-RESISTING\nPROPERTY (250\u2103)",
+      "quantity": 10.0,
+      "unit": "TIN",
+      "impa_bbox": [
+        98.75946044921875,
+        132.11863708496094,
+        132.3224334716797,
+        143.15533447265625
+      ],
+      "desc_bbox": [
+        148.3199462890625,
+        126.23863220214844,
+        543.6754760742188,
+        255.3653106689453
+      ],
+      "qty_bbox": [
+        466.55987548828125,
+        132.11863708496094,
+        491.71435546875,
+        143.15533447265625
+      ],
+      "unit_bbox": [
+        282.2381896972656,
+        126.23863220214844,
+        297.5229187011719,
+        137.27532958984375
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "450814",
+      "description": "\uff3bENG\uff3d ALUMINIUM SPRAY 400 ML TIN 400 ML ***** HIGH\nTEMPERATURE(MORE THEN 400\u2103)",
+      "quantity": 10.0,
+      "unit": "TIN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        148.3199462890625,
+        126.23863220214844,
+        543.6754760742188,
+        255.3653106689453
+      ],
+      "qty_bbox": [
+        466.55987548828125,
+        132.11863708496094,
+        491.71435546875,
+        143.15533447265625
+      ],
+      "unit_bbox": [
+        282.2381896972656,
+        126.23863220214844,
+        297.5229187011719,
+        137.27532958984375
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "550282",
+      "description": "\uff3bDECK\uff3d HAND CLEANING WIPES BLACK BOX PAINTSHOP WIPES\nNO 150 1.5",
+      "quantity": 2.0,
+      "unit": "CAN",
+      "impa_bbox": [
+        98.75946044921875,
+        198.7185516357422,
+        132.3224334716797,
+        209.7552490234375
+      ],
+      "desc_bbox": [
+        148.3199462890625,
+        192.8385467529297,
+        543.6802368164062,
+        321.9652099609375
+      ],
+      "qty_bbox": [
+        472.08013916015625,
+        198.7185516357422,
+        491.71282958984375,
+        209.7552490234375
+      ],
+      "unit_bbox": [
+        502.5597839355469,
+        198.7185516357422,
+        521.9293212890625,
+        209.7552490234375
+      ]
+    }
+  ],
+  "raw_text": "Please kindly help to quote\n2.\n450811\n\uff3b\nENG\n\uff3d\nZINC SPRAY 400 ML TIN 400 ML ***** HEAT-RESISTING\nPROPERTY (250\n\u2103\n)\n10.00\nTIN\n0\n3.\n450814\n\uff3b\nENG\n\uff3d\nALUMINIUM SPRAY 400 ML TIN 400 ML ***** HIGH\nTEMPERATURE(MORE THEN 400\n\u2103\n)\n10.00\nTIN\n0\n4.\n550282\n\uff3b\nDECK\n\uff3d\nHAND CLEANING WIPES BLACK BOX PAINTSHOP WIPES\nNO 150 1.5\n2.00\nCAN\n0\nThanks & Best Regards\nYi Thing\nLeader Marine (Singapore) Pte Ltd\n50 Tuas Avenue 11\n#02-11 Tuas Lot\nSingapore 639107\nTel: (+65) 6570 8385    DID: (+65) 6950 3862\nFax: (+65) 6570 6757\nE-mail: leader@leadermarine.com.sg\nOFFER:\nNo. 2 450811 SEALXPERT SP30 ZINC COLD-GALVANISING (BRIGHT) (450 ML) @ S$9.60/CAN\nNo. 3 450814 SEALXPERT SP30 ZINC COLD-GALVANISING (BRIGHT) (450 ML) @ S$9.60/CAN\nNo. 4 550282 SEALXPERT HAND CLEANING TOWELS (80 SHEETS) @ S$12.00/BUCKET\nOR SEALXPERT HAND SANITIZER TOWELS (80 SHEETS) @ S$30.00/BUCKET\nJANUARY 18, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

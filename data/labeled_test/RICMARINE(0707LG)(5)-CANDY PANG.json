@@ -1,0 +1,74 @@
+{
+  "filename": "RICMARINE(0707LG)(5)-CANDY PANG.pdf",
+  "num_pages": 1,
+  "customer_name": "RICMARINE",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "812652",
+      "description": "SLXPERT THRD SLANT",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        475.6900634765625,
+        401.50384521484375,
+        495.7060546875,
+        409.69384765625
+      ],
+      "desc_bbox": null,
+      "qty_bbox": null,
+      "unit_bbox": [
+        497.4400634765625,
+        401.50384521484375,
+        532.7861328125,
+        409.69384765625
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "812787",
+      "description": "SLXPERT",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        476.961669921875,
+        455.72979736328125,
+        498.645751953125,
+        464.602294921875
+      ],
+      "desc_bbox": null,
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3616638183594,
+        455.72979736328125,
+        538.6531982421875,
+        464.602294921875
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "812751",
+      "description": "SLXPERT THRDLOCKER",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        420.83575439453125,
+        606.6099853515625,
+        450.8597412109375,
+        618.8949584960938
+      ],
+      "desc_bbox": null,
+      "qty_bbox": null,
+      "unit_bbox": [
+        453.33575439453125,
+        606.6099853515625,
+        506.35467529296875,
+        618.8949584960938
+      ]
+    }
+  ],
+  "raw_text": "JULY 07, 2022\nOFFER:\nNo. 70 812787 SEALXPERT\nCYANOACRYLATE ADHESIVE CA401 (20 GRAMS)\n@ S$3.50/BOTTLE\nOR LOCTITE 401 INSTANT CYANOACRYLATE GLUE,\n20GRM @ S$9.00/BOTTLE\nPLEASE SEE QUOTE BELOW\nOFFER:\nNo. 67 812652 SEALXPERT THREAD SEALANT\nTS577, COURSE THREADS (50ML) @ S$8.00/BOTTLE\nOR LOCTITE 577 THREAD SEALANT, MEDIUM\nSTRENGTH 50ML @ S$21.00/BOTTLE\nOFFER:\nNo. 69 812751 SEALXPERT THREADLOCKER\nAT222, LOW STRENGTH (50ML) @ S$8.00/BOTTLE\nOR LOCTITE 222 THREADLOCKER, LOW STRENGTH\n50ML @ S$18.00/BOTTLE",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

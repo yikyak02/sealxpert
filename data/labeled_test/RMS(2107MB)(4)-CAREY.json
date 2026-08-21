@@ -1,0 +1,110 @@
+{
+  "filename": "RMS(2107MB)(4)-CAREY.pdf",
+  "num_pages": 2,
+  "customer_name": "RMS",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "450762",
+      "description": "450762EqName:ENGINE",
+      "quantity": 10.0,
+      "unit": "TUB",
+      "impa_bbox": [
+        120.23999786376953,
+        170.2757568359375,
+        153.3300018310547,
+        181.30575561523438
+      ],
+      "desc_bbox": [
+        120.23999786376953,
+        170.2757568359375,
+        348.9936218261719,
+        181.30575561523438
+      ],
+      "qty_bbox": [
+        351.8399963378906,
+        170.2757568359375,
+        379.4150695800781,
+        181.30575561523438
+      ],
+      "unit_bbox": [
+        382.44000244140625,
+        170.2757568359375,
+        398.98504638671875,
+        181.30575561523438
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "639307",
+      "description": "",
+      "quantity": 639307.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        229.68240356445312,
+        236.10003662109375,
+        271.9956359863281,
+        251.32803344726562
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        229.68240356445312,
+        236.10003662109375,
+        271.9956359863281,
+        251.32803344726562
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "639307",
+      "description": "",
+      "quantity": 639307.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        229.67999267578125,
+        275.70001220703125,
+        271.99322509765625,
+        290.9280090332031
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        229.67999267578125,
+        275.70001220703125,
+        271.99322509765625,
+        290.9280090332031
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "450762",
+      "description": "SEALXPERT 111 SILICONE GREASE (100 GRAMS) @",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        142.70074462890625,
+        411.44293212890625,
+        172.7247314453125,
+        423.7279052734375
+      ],
+      "desc_bbox": [
+        175.20074462890625,
+        411.44293212890625,
+        400.83575439453125,
+        423.7279052734375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        403.3507385253906,
+        411.44293212890625,
+        453.3727111816406,
+        423.7279052734375
+      ]
+    }
+  ],
+  "raw_text": "DEAR SIR/MADAM\nPlease offer your best price and lead time before 15\n\uff1a\n00\n\uff0c\nwhich will be highly appreciated.\nif no stock, pls tell delivery time\n.\n53.00 450762\nSILICONE\nGREASE, HIGH\nTEMPERATURE\n200GRM Has\nsuperior\nconductivity\nand is an\neffective\nlubricant in\na wide\ntemperature\nrange. Can\nbe applied\nto most\nmaterials,\nincluding\nplastic\nresin. As a\nwide variety\nof products\nare\navailable,\nplease\nspecify the\napplication\nof the\nproduct and\nthe size of\nthe\ncontainer\nrequired\nfrom the\ncode table\nbelow.\n450762EqName:ENGINE\nSTORES;\n10.00 TUB\nBest regards,\n\nCAREY(Ms)/\n\u5b8b\n\u51ef\u8389\nAssistant-Global Quotation Center\nRMS MARINE & OFFSHORE SERVICE (SINGAPORE) PTE LTD.\nMob:+86 15369329028\nTel: +86-335-5910193 | Wechat: +86-15369329028\nE-mail: enquiry@rmsmarineservice.com\nWebsite: www.rmsmarineservice.com\nAddress: 20 Tuas Avenue 6 639307\nwww.rmsmarineservice.com\n(Reliable & Responsive!)\nAddress: 20 Tuas Avenue 6 639307\nOffices: China\n\u00b7\nKorea\n\u00b7\nSingapore\n\u00b7\nEurope\nScope: Store\n\u00b7\nFood\n\u00b7\nFSR\n\u00b7\nEngineering\n\u00b7\nSpare\n\u00b7\nOffshore\n\u00b7\nCruise\n\u00b7\nLogistics\n\u00b7\nAgency\nOFFER:\nNo. 53 450762 SEALXPERT 111 SILICONE GREASE (100 GRAMS) @ S$9.30/CAN\nJULY 21, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

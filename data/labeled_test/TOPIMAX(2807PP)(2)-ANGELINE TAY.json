@@ -1,0 +1,73 @@
+{
+  "filename": "TOPIMAX(2807PP)(2)-ANGELINE TAY.pdf",
+  "num_pages": 1,
+  "customer_name": "TOPIMAX",
+  "line_items": [
+    {
+      "line_number": 10,
+      "impa_code": "450566",
+      "description": "ANTI-SEIZE COMPOUND, 500GRM 450566",
+      "quantity": 1.0,
+      "unit": "TIN",
+      "impa_bbox": [
+        354.1000061035156,
+        167.4999542236328,
+        386.26043701171875,
+        178.09994506835938
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        167.4999542236328,
+        386.26043701171875,
+        178.09994506835938
+      ],
+      "qty_bbox": [
+        414.7300109863281,
+        167.4999542236328,
+        420.1042175292969,
+        178.09994506835938
+      ],
+      "unit_bbox": [
+        448.95001220703125,
+        167.4999542236328,
+        463.9702453613281,
+        178.09994506835938
+      ]
+    },
+    {
+      "line_number": 17,
+      "impa_code": "551092",
+      "description": "AIR CONDITIONER CLEANER (JACKIE), 500ML 551092",
+      "quantity": 4.0,
+      "unit": "TIN",
+      "impa_bbox": [
+        354.1000061035156,
+        199.29994201660156,
+        386.26043701171875,
+        209.89993286132812
+      ],
+      "desc_bbox": [
+        117.0199966430664,
+        199.29994201660156,
+        386.26043701171875,
+        209.89993286132812
+      ],
+      "qty_bbox": [
+        414.7300109863281,
+        199.29994201660156,
+        420.1042175292969,
+        209.89993286132812
+      ],
+      "unit_bbox": [
+        448.95001220703125,
+        199.29994201660156,
+        463.9702453613281,
+        209.89993286132812
+      ]
+    }
+  ],
+  "raw_text": "Hi,\nGood day to you.\nPlease help to quote us for the following items:\nMARKING = HONOUR ( V-5 )\nNO.\nDESCRIPTION\nIMPA\nQTY\nUNIT\nUNIT PRICE\n10\nANTI-SEIZE COMPOUND, 500GRM\n450566\n1\nTIN\n17\nAIR CONDITIONER CLEANER (JACKIE), 500ML\n551092\n4\nTIN\nLooking forward to your reply.\nThanks & Regards\nAngeline Tay\nPurchasing Executive\nTop\nI\nntegration,\nMax\nimizing Results\nSHIP SUPPLY\n/ DE-SLOPPING\n/ PPG SIGMA PAINT\nTopimax Marine Pte Ltd\nA: 51 Bukit Batok Crescent,\n#01-13 Unity Centre, Singapore 658077\nTel:  +65 6842 6426 |Fax: +65 6842 6428\nHP: +65 9008 6215\nWebsite:\nwww.topimax.com.sg\n\u2026\nYour\nONE-STOP\nMarine Solutions !\nOFFER:\nNo. 10 450566 SEALXPERT COPPER ANTI-SEIZE COMPOUND (500G) C1000 @ S$7.50/TIN\nNo. 17 551092 ECOTREAT WT SCALE INHIBITOR (20 LTRS) @ S$60.00/CAN (\nNON RETURNABLE\n)\nOR SEALXPERT SP20 CLEANER AND DEGREASER (450 ML) @ S$10.00/CAN\nOR SEALXPERT AIR COOLER CLEANER (18 LTR) @ S$70.00/CAN\nJuly 28, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

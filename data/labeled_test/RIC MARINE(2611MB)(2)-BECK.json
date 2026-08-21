@@ -1,0 +1,32 @@
+{
+  "filename": "RIC MARINE(2611MB)(2)-BECK.pdf",
+  "num_pages": 2,
+  "customer_name": "RIC",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "450341",
+      "description": "SLXPERT OPEN GR & WIRE ROPE GRSE",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        419.3867492675781,
+        552.5817260742188,
+        439.4027404785156,
+        560.771728515625
+      ],
+      "desc_bbox": null,
+      "qty_bbox": null,
+      "unit_bbox": [
+        441.1367492675781,
+        552.5817260742188,
+        476.4828186035156,
+        560.771728515625
+      ]
+    }
+  ],
+  "raw_text": "OFFER:\nNo. 25 450341 SEALXPERT OPEN GEAR & WIRE ROPE GREASE\n(15 KG) OWPG150 @ S$80.00/CAN\nRECOMMEND:\nNo. 26 SEALXPERT EXTREME PRESSURE GREASE #3 (13 KG) EPG02\n@ S$32.00/CAN\n\nNOVEMBER 26, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

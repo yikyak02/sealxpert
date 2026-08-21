@@ -1,0 +1,63 @@
+{
+  "filename": "HARBBERPORT(2208JR)(1)-SYAHIRAH.pdf",
+  "num_pages": 1,
+  "customer_name": "HARBBERPORT",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "450702",
+      "description": "SEALXPERT SP40 MULTIPURPOSE",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        144.66900634765625,
+        441.36297607421875,
+        174.6929931640625,
+        453.64794921875
+      ],
+      "desc_bbox": [
+        177.16900634765625,
+        441.36297607421875,
+        328.178955078125,
+        453.64794921875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        330.66900634765625,
+        441.36297607421875,
+        381.67193603515625,
+        453.64794921875
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "450901",
+      "description": "SEALXPERT SP10 CONTACT CLEANER (450 ML) @",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        144.66900634765625,
+        453.61297607421875,
+        174.6929931640625,
+        465.89794921875
+      ],
+      "desc_bbox": [
+        177.16900634765625,
+        453.61297607421875,
+        395.80401611328125,
+        465.89794921875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        398.3190002441406,
+        453.61297607421875,
+        448.3409729003906,
+        465.89794921875
+      ]
+    }
+  ],
+  "raw_text": "OFFER:\nNO. 2 SEALXPERT SMOKE DETECTOR TESTER (450 ML) @ S$15.00/CAN\nNO. 3 SEALXPERT SMOKE DETECTOR TESTER (450 ML) @ S$15.00/CAN\nNO. 4 450702 SEALXPERT SP40 MULTIPURPOSE LUBRICANT (450ML) @ S$1.80/CAN\nNO. 5 450901 SEALXPERT SP10 CONTACT CLEANER (450 ML) @ S$6.00/CAN\nOR CRC CO CONTACT CLEANER (300 GRAMS) @ S$8.00/CAN\nAUGUST 22, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

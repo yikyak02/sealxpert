@@ -1,0 +1,167 @@
+{
+  "filename": "TOPIMAX(2611JL)(1)-YEO LI YIN.pdf",
+  "num_pages": 1,
+  "customer_name": "TOPIMAX",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "3M Particulate Respirator (Face Mask) N-95 20's/",
+      "quantity": 5.0,
+      "unit": "PKT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        109.29695129394531,
+        185.57945251464844,
+        475.06951904296875,
+        199.0360565185547
+      ],
+      "qty_bbox": [
+        469.477294921875,
+        185.57945251464844,
+        475.06951904296875,
+        199.0360565185547
+      ],
+      "unit_bbox": [
+        331.2316589355469,
+        185.57945251464844,
+        345.5971374511719,
+        199.0360565185547
+      ]
+    },
+    {
+      "line_number": 3,
+      "impa_code": "",
+      "description": "Latex Glove, Powder-Free Size L 100's/",
+      "quantity": 2.0,
+      "unit": "PKT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        109.31999969482422,
+        201.65940856933594,
+        281.31524658203125,
+        215.1160125732422
+      ],
+      "qty_bbox": [
+        469.79998779296875,
+        200.81944274902344,
+        475.3922119140625,
+        214.2760467529297
+      ],
+      "unit_bbox": [
+        283.7749328613281,
+        201.65940856933594,
+        298.1414794921875,
+        215.1160125732422
+      ]
+    },
+    {
+      "line_number": 4,
+      "impa_code": "",
+      "description": "Isolation Gown W/Wrist Cuff",
+      "quantity": 20.0,
+      "unit": "PC",
+      "impa_bbox": null,
+      "desc_bbox": [
+        109.31999969482422,
+        217.6194305419922,
+        238.10409545898438,
+        231.07603454589844
+      ],
+      "qty_bbox": [
+        466.9200134277344,
+        216.7794647216797,
+        478.1474914550781,
+        230.23606872558594
+      ],
+      "unit_bbox": [
+        504.20916748046875,
+        216.7794647216797,
+        515.842529296875,
+        230.23606872558594
+      ]
+    },
+    {
+      "line_number": 5,
+      "impa_code": "",
+      "description": "Hand Sanitizer Gel 500ML Pump Bottle",
+      "quantity": 12.0,
+      "unit": "BTL",
+      "impa_bbox": null,
+      "desc_bbox": [
+        82.44000244140625,
+        232.8594207763672,
+        282.7998046875,
+        247.0360565185547
+      ],
+      "qty_bbox": [
+        466.9200134277344,
+        232.8594207763672,
+        478.1474914550781,
+        246.31602478027344
+      ],
+      "unit_bbox": [
+        501.9303894042969,
+        232.8594207763672,
+        517.9525756835938,
+        246.31602478027344
+      ]
+    },
+    {
+      "line_number": 6,
+      "impa_code": "",
+      "description": "Hand Washing Liquid Anti-Bacterial 500 ML Pump Bottle",
+      "quantity": 12.0,
+      "unit": "BTL",
+      "impa_bbox": null,
+      "desc_bbox": [
+        109.31999969482422,
+        249.65940856933594,
+        360.85699462890625,
+        263.11602783203125
+      ],
+      "qty_bbox": [
+        466.9200134277344,
+        248.81944274902344,
+        478.1474914550781,
+        262.27606201171875
+      ],
+      "unit_bbox": [
+        501.9303894042969,
+        248.81944274902344,
+        517.9525756835938,
+        262.27606201171875
+      ]
+    },
+    {
+      "line_number": 7,
+      "impa_code": "",
+      "description": "COVID-19 Ag Tests Kit (Nasal Swab), SD BIOSENSOR 25",
+      "quantity": 5.0,
+      "unit": "BOX",
+      "impa_bbox": null,
+      "desc_bbox": [
+        109.31999969482422,
+        264.77947998046875,
+        475.3922119140625,
+        279.0760498046875
+      ],
+      "qty_bbox": [
+        469.79998779296875,
+        264.77947998046875,
+        475.3922119140625,
+        278.236083984375
+      ],
+      "unit_bbox": [
+        354.27532958984375,
+        265.61944580078125,
+        393.5829772949219,
+        279.0760498046875
+      ]
+    }
+  ],
+  "raw_text": "Dear Sir/Ms,\nGood day.\nPlease quote your best prices for following item(s).\nMARKING = MAJE 029\nNO.\nDESCRIPTION\nIMPA NO.\nQTY\nUNIT\n1\n3M Particulate Respirator (Face Mask) N-95 20's/ Pkt\n5\nPKT\n3\nLatex Glove, Powder-Free Size L 100's/ Pkt\n2\nPKT\n4\nIsolation Gown W/Wrist Cuff\n20\nPC\n5\nHand Sanitizer Gel 500ML Pump Bottle\n12\nBTL\n6\nHand Washing Liquid Anti-Bacterial 500 ML Pump Bottle\n12\nBTL\n7\nCOVID-19 Ag Tests Kit (Nasal Swab), SD BIOSENSOR 25 Sets/Box\n5\nBOX\nThank you.\nBest Regards,\nYeo Li Yin\nPurchasing Executive\nTop I\nntegration,\nMax\nimizing Results\nSHIP SUPPLY\n/ FRESH WATER\n/ DE-SLOPPING\n/ PPG SIGMA PAINT\nOFFER:\nITEM NO. 5 SEALXPERT HAND SANITIZER (500ML) @S$6.00/CAN\nRECOMMEND:\nITEM NO. 6 BRIGHTMAX LIQUID HAND SOAP (500ML) @S$1.20/BOT\nNOV. 26, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

@@ -1,0 +1,63 @@
+{
+  "filename": "FUJI(0707LG)(1)-Lim Siew Ping.pdf",
+  "num_pages": 1,
+  "customer_name": "FUJI",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "Slide on Cable Markers, 1.3- 2.8mm, A-Z Letters, 100 Each",
+      "quantity": 1.0,
+      "unit": "BOX",
+      "impa_bbox": null,
+      "desc_bbox": [
+        81.59947204589844,
+        140.75416564941406,
+        496.2685546875,
+        165.23085021972656
+      ],
+      "qty_bbox": [
+        81.59947204589844,
+        147.47413635253906,
+        87.19340515136719,
+        158.5108184814453
+      ],
+      "unit_bbox": [
+        432.23980712890625,
+        147.47413635253906,
+        448.89410400390625,
+        158.5108184814453
+      ]
+    },
+    {
+      "line_number": 2,
+      "impa_code": "",
+      "description": "Slide on Cable Markers, 1.3- 2.8mm, 0-9 Numbers, 100 Each",
+      "quantity": 1.0,
+      "unit": "BOX",
+      "impa_bbox": null,
+      "desc_bbox": [
+        81.59947204589844,
+        173.2741241455078,
+        496.2685546875,
+        197.75074768066406
+      ],
+      "qty_bbox": [
+        404.75982666015625,
+        181.01361083984375,
+        409.3202209472656,
+        190.0110321044922
+      ],
+      "unit_bbox": [
+        432.23980712890625,
+        179.99403381347656,
+        448.89410400390625,
+        191.0307159423828
+      ]
+    }
+  ],
+  "raw_text": "Good afternoon, Sir.\nPlease quote me your best price:-\nS/NO\nPART.NO\nITEM DESCRIPITION\nQTY\nUOM\nPRICE\n1\nSlide on Cable Markers, 1.3- 2.8mm, A-Z Letters,\n100 Each\n1\nBox\n0\n2\nSlide on Cable Markers, 1.3- 2.8mm, 0-9 Numbers,\n100 Each\n1\nBox\n0\nThank You & Best Regards\n-----------------------------------------------\nLim Siew Ping\nSenior Purchasing Officer\nTeam D\nFuji Trading (S) Pte Ltd\n24 Chia Ping Road Singapore 619976\nTel : (65) 62641755\nDDI : (65) 63056841\nFax : (65) 62650274\nWeb :\nhttp://www.fujifts.com\nUNABLE TO QUOTE AS ITEM IS NOT WITHIN OUR PRODUCT RANGE\nJULY 07, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

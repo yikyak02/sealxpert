@@ -1,0 +1,228 @@
+{
+  "filename": "RICHSHORE(2608MB)(1)-ANGELA LAU.pdf",
+  "num_pages": 1,
+  "customer_name": "RICHSHORE",
+  "line_items": [
+    {
+      "line_number": 34,
+      "impa_code": "550107",
+      "description": "550107 SOAP POWDER LAUNDRY 500GRM",
+      "quantity": 150.0,
+      "unit": "PACKET",
+      "impa_bbox": [
+        108.83999633789062,
+        107.732666015625,
+        147.71998596191406,
+        122.07939147949219
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        100.29266357421875,
+        319.4238586425781,
+        129.63938903808594
+      ],
+      "qty_bbox": [
+        438.4800109863281,
+        107.732666015625,
+        457.9200439453125,
+        122.07939147949219
+      ],
+      "unit_bbox": [
+        471.3599853515625,
+        107.732666015625,
+        521.7614135742188,
+        122.07939147949219
+      ]
+    },
+    {
+      "line_number": 36,
+      "impa_code": "550163",
+      "description": "550163 LIQUID, CLEANER PURPOSE CLEANER",
+      "quantity": 2.0,
+      "unit": "CARTON",
+      "impa_bbox": [
+        108.83999633789062,
+        183.5726318359375,
+        147.71998596191406,
+        197.9193572998047
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        176.01263427734375,
+        402.2403259277344,
+        205.35935974121094
+      ],
+      "qty_bbox": [
+        444.9599914550781,
+        183.5726318359375,
+        451.44000244140625,
+        197.9193572998047
+      ],
+      "unit_bbox": [
+        469.9200134277344,
+        183.5726318359375,
+        523.1985473632812,
+        197.9193572998047
+      ]
+    },
+    {
+      "line_number": 37,
+      "impa_code": "550168",
+      "description": "550168 GENERAL PURPORE,",
+      "quantity": 50.0,
+      "unit": "BOTTLE",
+      "impa_bbox": [
+        108.83999633789062,
+        266.732666015625,
+        147.71998596191406,
+        281.0793762207031
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        266.732666015625,
+        454.6800231933594,
+        281.0793762207031
+      ],
+      "qty_bbox": [
+        441.7200012207031,
+        266.732666015625,
+        454.6800231933594,
+        281.0793762207031
+      ],
+      "unit_bbox": [
+        471.7200012207031,
+        266.732666015625,
+        521.3956909179688,
+        281.0793762207031
+      ]
+    },
+    {
+      "line_number": 41,
+      "impa_code": "550307",
+      "description": "550307 CLEANSER TOILET BOWL, HARPIC 500GRM",
+      "quantity": 100.0,
+      "unit": "BOTTLE",
+      "impa_bbox": [
+        108.83999633789062,
+        306.692626953125,
+        147.71998596191406,
+        321.0393371582031
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        299.13262939453125,
+        321.9458312988281,
+        328.4793395996094
+      ],
+      "qty_bbox": [
+        438.4800109863281,
+        306.692626953125,
+        457.9200439453125,
+        321.0393371582031
+      ],
+      "unit_bbox": [
+        471.7200012207031,
+        306.692626953125,
+        521.3956909179688,
+        321.0393371582031
+      ]
+    },
+    {
+      "line_number": 44,
+      "impa_code": "550343",
+      "description": "550343 CLEANER DRAIN PIPE 5KGS",
+      "quantity": 2.0,
+      "unit": "BOTTLE",
+      "impa_bbox": [
+        108.83999633789062,
+        332.3726501464844,
+        147.71998596191406,
+        346.7193603515625
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        332.3726501464844,
+        331.30682373046875,
+        346.7193603515625
+      ],
+      "qty_bbox": [
+        444.9599914550781,
+        332.3726501464844,
+        451.44000244140625,
+        346.7193603515625
+      ],
+      "unit_bbox": [
+        471.7200012207031,
+        332.3726501464844,
+        521.3956909179688,
+        346.7193603515625
+      ]
+    },
+    {
+      "line_number": 45,
+      "impa_code": "550608",
+      "description": "550608 INSECTICIDE COCKROACH RESIDUAL, 5LTR",
+      "quantity": 4.0,
+      "unit": "BOTTLE",
+      "impa_bbox": [
+        108.83999633789062,
+        358.1726379394531,
+        147.71998596191406,
+        372.51934814453125
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        350.7326354980469,
+        326.2693176269531,
+        379.9593505859375
+      ],
+      "qty_bbox": [
+        444.9599914550781,
+        358.1726379394531,
+        451.44000244140625,
+        372.51934814453125
+      ],
+      "unit_bbox": [
+        471.7200012207031,
+        358.1726379394531,
+        521.3956909179688,
+        372.51934814453125
+      ]
+    },
+    {
+      "line_number": 46,
+      "impa_code": "550622",
+      "description": "550622 AEROSOL, \"KEEN\" 300ML X",
+      "quantity": 10.0,
+      "unit": "CARTON",
+      "impa_bbox": [
+        108.83999633789062,
+        398.13262939453125,
+        147.71998596191406,
+        412.4793395996094
+      ],
+      "desc_bbox": [
+        108.83999633789062,
+        398.13262939453125,
+        327.82196044921875,
+        412.4793395996094
+      ],
+      "qty_bbox": [
+        441.7200012207031,
+        398.13262939453125,
+        454.6800231933594,
+        412.4793395996094
+      ],
+      "unit_bbox": [
+        469.9200134277344,
+        398.13262939453125,
+        523.1985473632812,
+        412.4793395996094
+      ]
+    }
+  ],
+  "raw_text": "Please quote\n34\n550107\nSOAP POWDER LAUNDRY\n500GRM\n150\nPACKET\n36\n550163\nAJAX ALL PURPOSE\nLIQUID, CLEANER\nW/AMMONIA 750MLX16BTL\n** OFFER\n\"AJAX\"\nBRAND ALL\nPURPOSE\nCLEANER\n1LTR X 12'S\nPER CARTON\n(NO LOOSE)\n2\nCARTON\n37\n550168\nCLEANER LIQUID\nGENERAL PURPORE,\nCONCENTRATED 500ML\n50\nBOTTLE\n41\n550307\nCLEANSER TOILET BOWL,\nHARPIC 500GRM\n100\nBOTTLE\n44\n550343\nCLEANER DRAIN PIPE 5KGS\n2\nBOTTLE\n45\n550608\nINSECTICIDE COCKROACH\nRESIDUAL, 5LTR\n4\nBOTTLE\n46\n550622\nCOCKROACH KILLER\nAEROSOL, \"KEEN\" 300ML X\n12TIN\n10\nCARTON\nRegards\nAngela lau\nRICHSHORE MARINE SUPPLIES PTE LTD\n48 Toh Guan Road East #02-119/120 Enterprise Hub Singapore 608586\nTel: (65) 6896 7761 DID: (65) 6594 1347 Fax: (65) 6316 1978\nEmail:\nangelalau@richshore.com\nWebsite:\nwww.richshore.com\nOFFER:\nNo. 34 550107 BRIGHTMAX DETERGENT POWDER (500 GRAMS) @ S$0.50/PACK\nNo. 36 550163 BRIGHTMAX ALL PURPOSE CLEANER WITH AMMONIA (1 LTR) @ S$1.80/BOTTLE\nNo. 37 550168 BRIGHTMAX ALL PURPOSE CLEANER (1 LTR) @ S$1.20/BOTTLE\nNo. 41 550307 BRIGHTMAX TOILET CLEANER (500ML) @ S$1.10/BOTTLE\nNo. 44 550343 BRIGHTMAX DRAIN CLEANER (500 GRAMS) @ S$3.80/PACK\nOR BRIGHTMAX DRAIN CLEANER BOTTLED (500 GRAMS) @ S$3.80/BOTTLE\nNo. 45 550608 BRIGHTMAX INSECTICIDE FLUID (4 LTRS) @ S$11.80/CAN\nNo. 46 550622 BRIGHTMAX INSECTICIDE SPRAY (330ML) @ S$1.80/CAN\nAUGUST 26, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

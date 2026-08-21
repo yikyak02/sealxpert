@@ -1,0 +1,675 @@
+{
+  "filename": "CMMARINE(2204PP)(1)-EDWIN CHEE.pdf",
+  "num_pages": 2,
+  "customer_name": "CMMARINE",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "17 41 76 PLASTIC BAGS FOR GARBAGE DISPOSAL , BLACK, SIZE 500X400X1300MM",
+      "quantity": 1.0,
+      "unit": "PKT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        130.3899383544922,
+        412.90594482421875,
+        139.3099365234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.75,
+        130.3899383544922,
+        516.43798828125,
+        139.3099365234375
+      ]
+    },
+    {
+      "line_number": 2,
+      "impa_code": "",
+      "description": "17 42 72 REPLACEABLE HEAD FOR YACHT MOP",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        151.58995056152344,
+        277.27398681640625,
+        160.50994873046875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        151.58995056152344,
+        516.8699951171875,
+        160.50994873046875
+      ]
+    },
+    {
+      "line_number": 3,
+      "impa_code": "",
+      "description": "19 01 04 GLOVE, COTTON WORKING ORDINARY",
+      "quantity": 1.0,
+      "unit": "PR",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        167.20994567871094,
+        277.8899841308594,
+        181.5299072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        502.95001220703125,
+        167.20994567871094,
+        514.1259765625,
+        176.12994384765625
+      ]
+    },
+    {
+      "line_number": 4,
+      "impa_code": "",
+      "description": "21 14 51 SEIZING WIRE, 2MM DIA",
+      "quantity": 1.0,
+      "unit": "KGS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        188.40989685058594,
+        548.0280151367188,
+        202.72991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.1499938964844,
+        188.40989685058594,
+        517.0780029296875,
+        197.32989501953125
+      ]
+    },
+    {
+      "line_number": 5,
+      "impa_code": "",
+      "description": "21 14 53 SEIZING WIRE, 4MM DIA",
+      "quantity": 1.0,
+      "unit": "KGS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        209.40989685058594,
+        548.0280151367188,
+        223.72991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.1499938964844,
+        209.40989685058594,
+        517.0780029296875,
+        218.32989501953125
+      ]
+    },
+    {
+      "line_number": 6,
+      "impa_code": "",
+      "description": "23 29 07 COTTON RAGS,WHITE 100% COTTON NON STERILIZED TSHIRT ASSTD COLOURS",
+      "quantity": 1.0,
+      "unit": "KGS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        230.6099090576172,
+        552.4180297851562,
+        239.5299072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.1499938964844,
+        230.6099090576172,
+        517.0780029296875,
+        239.5299072265625
+      ]
+    },
+    {
+      "line_number": 7,
+      "impa_code": "",
+      "description": "45 07 02 WD-40,",
+      "quantity": 1.0,
+      "unit": "TIN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        251.6099090576172,
+        153.67398071289062,
+        260.5299072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        155.8499755859375,
+        251.6099090576172,
+        188.25796508789062,
+        260.5299072265625
+      ]
+    },
+    {
+      "line_number": 8,
+      "impa_code": "",
+      "description": "51 04 62 MINI PAINT ROLLERS - SPARE ROLLER ONLY ( 100MM )",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        272.8099365234375,
+        339.6879577636719,
+        281.72991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        272.8099365234375,
+        516.8699951171875,
+        281.72991943359375
+      ]
+    },
+    {
+      "line_number": 9,
+      "impa_code": "",
+      "description": "55 01 10 LAUNDRY SOAP POWDER WITH ENZYME, 1 KG",
+      "quantity": 1.0,
+      "unit": "KGS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        293.8399658203125,
+        307.92205810546875,
+        302.75994873046875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.1499938964844,
+        293.8399658203125,
+        517.0780029296875,
+        302.75994873046875
+      ]
+    },
+    {
+      "line_number": 10,
+      "impa_code": "",
+      "description": "LAUNDRY SOAP POWDER WITH ENZYME, 1 KG KGS 100",
+      "quantity": 1.0,
+      "unit": "TIN",
+      "impa_bbox": null,
+      "desc_bbox": [
+        96.04900360107422,
+        293.8399658203125,
+        552.4180297851562,
+        302.75994873046875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 11,
+      "impa_code": "",
+      "description": "61 12 82 WRENCH",
+      "quantity": 1.0,
+      "unit": "SET",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        336.0399475097656,
+        548.0280151367188,
+        344.9599304199219
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        164.85000610351562,
+        336.0399475097656,
+        182.46600341796875,
+        344.9599304199219
+      ]
+    },
+    {
+      "line_number": 12,
+      "impa_code": "",
+      "description": "82 WRENCH SET, ALLEN HEXAGON, SIZE 1/8 TO 1/2' SET 1",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        96.04900360107422,
+        336.0399475097656,
+        548.0280151367188,
+        344.9599304199219
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 13,
+      "impa_code": "",
+      "description": "61 40 69 HOSE BAND STAINLESS STEEL, SIZE : \u03a6 22 - 32MM",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        378.23992919921875,
+        322.9560241699219,
+        387.159912109375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        378.23992919921875,
+        516.8699951171875,
+        387.159912109375
+      ]
+    },
+    {
+      "line_number": 14,
+      "impa_code": "",
+      "description": "51 SEIZING WIRE, 2MM DIA KGS 5",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        96.04900360107422,
+        188.40989685058594,
+        548.0280151367188,
+        202.72991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 15,
+      "impa_code": "",
+      "description": "61 48 59 RESINOID CUT-OFF WHEELS 100mm X 2mm X 15.8mm (GOOD QUALITY)",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        40.025001525878906,
+        420.4599304199219,
+        552.4180297851562,
+        429.3799133300781
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        420.4599304199219,
+        516.8699951171875,
+        429.3799133300781
+      ]
+    },
+    {
+      "line_number": 16,
+      "impa_code": "",
+      "description": "61 48 03 RESINOID OFFSET GRINDING WHEEL 100mm X 6mm X 15mm",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        441.6599426269531,
+        360.14599609375,
+        450.5799255371094
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        441.6599426269531,
+        516.8699951171875,
+        450.5799255371094
+      ]
+    },
+    {
+      "line_number": 17,
+      "impa_code": "",
+      "description": "41 76 PLASTIC BAGS FOR GARBAGE DISPOSAL , BLACK, SIZE 500X400X1300MM PKT 10",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        130.3899383544922,
+        550.22802734375,
+        139.3099365234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 18,
+      "impa_code": "",
+      "description": "65 31 57 PRESSURE GAUGE ( -1 to 5 bar ) BOTTOM CONNECTION WITH BACK FLANGE",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        483.85992431640625,
+        423.27996826171875,
+        492.7799072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        483.85992431640625,
+        516.8699951171875,
+        492.7799072265625
+      ]
+    },
+    {
+      "line_number": 19,
+      "impa_code": "",
+      "description": "01 04 GLOVE, COTTON WORKING ORDINARY PR 100",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        85.04900360107422,
+        167.20994567871094,
+        552.4180297851562,
+        181.5299072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 20,
+      "impa_code": "",
+      "description": "65 32 81 PRESSURE GAUGE ( 0 to 60 bar ) REAR CONNECTION WITH FRONT FLANGE",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        526.0899658203125,
+        548.0280151367188,
+        535.0099487304688
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        526.0899658203125,
+        516.8699951171875,
+        535.0099487304688
+      ]
+    },
+    {
+      "line_number": 21,
+      "impa_code": "",
+      "description": "14 51 SEIZING WIRE, 2MM DIA KGS 5",
+      "quantity": 2.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        42.224998474121094,
+        188.40989685058594,
+        548.0280151367188,
+        202.72991943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 22,
+      "impa_code": "",
+      "description": "67 08 01 STEEL CHECKER PLATE - HOT ROLLED 914 x 1829 x 3.2T",
+      "quantity": 1.0,
+      "unit": "SHT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        568.2899169921875,
+        548.0280151367188,
+        577.2098999023438
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.54998779296875,
+        568.2899169921875,
+        516.6219482421875,
+        577.2098999023438
+      ]
+    },
+    {
+      "line_number": 23,
+      "impa_code": "",
+      "description": "29 07 COTTON RAGS,WHITE 100% COTTON NON STERILIZED TSHIRT ASSTD COLOURS KGS 100",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        85.04900360107422,
+        230.6099090576172,
+        552.4180297851562,
+        239.5299072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 24,
+      "impa_code": "",
+      "description": "69 12 22 STEEL UNGALV BOLT WITH NUT M12 X 50MM",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        610.4799194335938,
+        303.32000732421875,
+        619.39990234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        610.4799194335938,
+        516.8699951171875,
+        619.39990234375
+      ]
+    },
+    {
+      "line_number": 25,
+      "impa_code": "",
+      "description": "69 12 84 STEEL UNGALV BOLT WITH NUT M16 X 65MM",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        631.5099487304688,
+        303.32000732421875,
+        640.429931640625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        631.5099487304688,
+        516.8699951171875,
+        640.429931640625
+      ]
+    },
+    {
+      "line_number": 26,
+      "impa_code": "",
+      "description": "73 14 76 STEEL BUT WELDING ELBOWS 90* SCHED 80 ( 50A )",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        652.7099609375,
+        548.0280151367188,
+        661.6299438476562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        652.7099609375,
+        516.8699951171875,
+        661.6299438476562
+      ]
+    },
+    {
+      "line_number": 27,
+      "impa_code": "",
+      "description": "73 14 80 STEEL BUT WELDING ELBOWS 90* SCHED 80 ( 100A )",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        673.7099609375,
+        332.1539611816406,
+        682.6299438476562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        673.7099609375,
+        516.8699951171875,
+        682.6299438476562
+      ]
+    },
+    {
+      "line_number": 28,
+      "impa_code": "",
+      "description": "75 66 03 BALL VALVES ( DIN) 1/2 INC",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        694.909912109375,
+        231.9459686279297,
+        703.8298950195312
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.3500061035156,
+        694.909912109375,
+        516.8699951171875,
+        703.8298950195312
+      ]
+    },
+    {
+      "line_number": 29,
+      "impa_code": "",
+      "description": "07 COTTON RAGS,WHITE 100% COTTON NON STERILIZED TSHIRT ASSTD COLOURS KGS 100",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        96.04900360107422,
+        230.6099090576172,
+        552.4180297851562,
+        239.5299072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 30,
+      "impa_code": "",
+      "description": "81 26 02 SILICONE SEALANT (CLEAR),",
+      "quantity": 1.0,
+      "unit": "TUB",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        737.1349487304688,
+        238.80201721191406,
+        746.054931640625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        240.97801208496094,
+        737.1349487304688,
+        285.8020324707031,
+        746.054931640625
+      ]
+    },
+    {
+      "line_number": 31,
+      "impa_code": "",
+      "description": "57 PRESSURE GAUGE ( -1 to 5 bar ) BOTTOM CONNECTION WITH BACK FLANGE PCS 4",
+      "quantity": 1.0,
+      "unit": "TUB",
+      "impa_bbox": null,
+      "desc_bbox": [
+        96.04900360107422,
+        483.85992431640625,
+        548.0280151367188,
+        492.7799072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 32,
+      "impa_code": "",
+      "description": "72 PRESSURE GAUGE ( 0 to 16 bar ) REAR CONNECTION WITH FRONT FLANGE PCS 4",
+      "quantity": 1.0,
+      "unit": "MTR",
+      "impa_bbox": null,
+      "desc_bbox": [
+        96.04900360107422,
+        504.889892578125,
+        548.0280151367188,
+        513.8098754882812
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": 34,
+      "impa_code": "",
+      "description": "81 56 02 HIGH PERFORMANCE NON-ASBESTOS SHEET, 1270 X 1270 X 1.5MM T",
+      "quantity": 1.0,
+      "unit": "SHT",
+      "impa_bbox": null,
+      "desc_bbox": [
+        74.0250015258789,
+        62.58995819091797,
+        548.0280151367188,
+        71.50995635986328
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.54998779296875,
+        62.58995819091797,
+        516.6219482421875,
+        71.50995635986328
+      ]
+    },
+    {
+      "line_number": 35,
+      "impa_code": "",
+      "description": "85 13 41 ELECTRODE LB - 52, 2.6D x 350L",
+      "quantity": 1.0,
+      "unit": "KGS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        40.025001525878906,
+        83.58995819091797,
+        250.86595153808594,
+        98.09992218017578
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        500.1499938964844,
+        83.58995819091797,
+        517.0780029296875,
+        92.50995635986328
+      ]
+    }
+  ],
+  "raw_text": "Good morning,\nPlease assist a quote:\nNO\n.\nNO\nITEM DESCRIPTION\nUNIT\nREQ\nD\n1\n17 41 76\nPLASTIC BAGS FOR GARBAGE DISPOSAL , BLACK, SIZE 500X400X1300MM\nPKT\n10\n2\n17 42 72\nREPLACEABLE HEAD FOR YACHT MOP\nPCS\n10\n3\n19 01 04\nGLOVE, COTTON WORKING ORDINARY\nPR\n100\n4\n21 14 51\nSEIZING WIRE, 2MM DIA\nKGS\n5\n5\n21 14 53\nSEIZING WIRE, 4MM DIA\nKGS\n5\n6\n23 29 07\nCOTTON RAGS,WHITE 100% COTTON NON STERILIZED TSHIRT ASSTD COLOURS\nKGS\n100\n7\n45 07 02\nWD-40, 360ml/tin\nTIN\n6\n8\n51 04 62\nMINI PAINT ROLLERS - SPARE ROLLER ONLY ( 100MM )\nPCS\n30\n9\n55 01 10\nLAUNDRY SOAP POWDER WITH ENZYME, 1 KG\nKGS\n100\n10\n55 02 71\nHAND CLEANER, WATERLESS 1KG/TIN\nTIN\n6\n11\n61 12 82\nWRENCH SET, ALLEN HEXAGON, SIZE 1/8 TO 1/2'\nSET\n1\n12\n61 40 67\nHOSE BAND STAINLESS STEEL, SIZE: \u03a6 15 - 24MM\nPCS\n10\n13\n61 40 69\nHOSE BAND STAINLESS STEEL, SIZE : \u03a6 22 - 32MM\nPCS\n10\n14\n61 40 70\nHOSE BAND STAINLESS STEEL, SIZE : \u03a6 32 - 44MM\nPCS\n10\n15\n61 48 59\nRESINOID CUT-OFF WHEELS 100mm X 2mm X 15.8mm (GOOD QUALITY)\nPCS\n100\n16\n61 48 03\nRESINOID OFFSET GRINDING WHEEL 100mm X 6mm X 15mm\nPCS\n30\n17\n65 08 71\nOIL GAUGING TAPES, 15 M\nPCS\n2\n18\n65 31 57\nPRESSURE GAUGE ( -1 to 5 bar ) BOTTOM CONNECTION WITH BACK FLANGE\nPCS\n4\n19\n65 32 72\nPRESSURE GAUGE ( 0 to 16 bar ) REAR CONNECTION WITH FRONT FLANGE\nPCS\n4\n20\n65 32 81\nPRESSURE GAUGE ( 0 to 60 bar ) REAR CONNECTION WITH FRONT FLANGE\nPCS\n2\n21\n67 06 07\nSTEEL EQUAL ANGLE HOT ROLLED ( WxDxT) ( 50 X 50 X 4 )\nLGH\n2\n22\n67 08 01\nSTEEL CHECKER PLATE - HOT ROLLED 914 x 1829 x 3.2T\nSHT\n3\n23\n69 11 81\nSTEEL UNGALV BOLT WITH NUT  M10 X 40MM\nPCS\n100\n24\n69 12 22\nSTEEL UNGALV BOLT WITH NUT  M12 X 50MM\nPCS\n100\n25\n69 12 84\nSTEEL UNGALV BOLT WITH NUT  M16 X 65MM\nPCS\n50\n26\n73 14 76\nSTEEL BUT WELDING ELBOWS 90* SCHED 80 ( 50A )\nPCS\n8\n27\n73 14 80\nSTEEL BUT WELDING ELBOWS 90* SCHED 80 ( 100A )\nPCS\n6\n28\n75 66 03\nBALL VALVES ( DIN) 1/2 INC\nPCS\n10\n29\n81 25 02\nTEFLON SEAL TAPES, 20MM W x 0.1MM T\nPCS\n24\n30\n81 26 02\nSILICONE SEALANT (CLEAR), 350grm/tube\nTUBE\n3\n31\n81 26 04\nHIGH TEMPERATURE SILICONE SEALANT - COLOURED (RED) 100gram\nTUBE\n20\n32\n81 11 13\nNATURAL RUBBER JOINT SHEET, 2.0mm THICKNESS\nMTR\n2\n\n33\n81 46 82\nBELT WAX, SPRAY LIQUID   ( FOR AHU V-BELT )\nTIN\n6\n34\n81 56 02\nHIGH PERFORMANCE NON-ASBESTOS SHEET, 1270 X 1270 X 1.5MM T\nSHT\n2\n35\n85 13 41\nELECTRODE LB - 52, 2.6D x 350L\nKGS\n30\nThanks & Best Regards\nEdwin Chee\nCM\nMARINE SERVICES PTE LTD\n1 Kaki Bukit Road 1\n#03-40 Enterprise One\nSingapore 415934\nTel : (65) 6744 1227\nFax : (65) 6745 6614\nEmail : cmmarine@singnet.com.sg\nWebsite : http://www.cmmarine.com.sg\nOFFER:\nNo. 7 450702 SEALXPERT SP40 MULTIPURPOSE LUBRICANT (450ML) @ S$1.80/CAN\nNo. 9 550110 BRIGHTMAX DETERGENT POWDER (1 KG) @ S$1.00/PCK\nNo. 10 550271 SEALXPERT ANTISEPTIC HAND GEL (1 KG) @ S$2.00/CAN\nNo. 30 812602 CLEAR RTV SILICONE (310ML) @ S$2.00/PC\nNo. 31 812604 WHITE RTV SILICONE (310ML) @ S$2.00/PC\nNo. 33 814682 SEALXPERT SP60 SILICONE GREASE (450 ML) @ S$8.00/CAN\nApril 22, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

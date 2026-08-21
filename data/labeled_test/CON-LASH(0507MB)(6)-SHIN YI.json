@@ -1,0 +1,84 @@
+{
+  "filename": "CON-LASH(0507MB)(6)-SHIN YI.pdf",
+  "num_pages": 1,
+  "customer_name": "CON",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "812785",
+      "description": "GLUE THREADLOCKER LOCTITE 277 HIGH STRENGTH 250ML",
+      "quantity": 0,
+      "unit": "BTL",
+      "impa_bbox": [
+        94.18219757080078,
+        71.93944549560547,
+        127.59317016601562,
+        85.39604187011719
+      ],
+      "desc_bbox": [
+        130.15322875976562,
+        71.93944549560547,
+        396.05157470703125,
+        85.39604187011719
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        433.32000732421875,
+        71.93944549560547,
+        454.9774169921875,
+        85.39604187011719
+      ]
+    },
+    {
+      "line_number": null,
+      "impa_code": "637450",
+      "description": "",
+      "quantity": 637450.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        196.30331420898438,
+        179.51808166503906,
+        226.55177307128906,
+        191.66928100585938
+      ],
+      "desc_bbox": null,
+      "qty_bbox": [
+        196.30331420898438,
+        179.51808166503906,
+        226.55177307128906,
+        191.66928100585938
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "812785",
+      "description": "SEALXPERT THREADLOCKER AT277, HIGH STRENGTH (50ML) @",
+      "quantity": 0,
+      "unit": "BOTTLE",
+      "impa_bbox": [
+        126.46656036376953,
+        346.8555908203125,
+        156.4905548095703,
+        359.14056396484375
+      ],
+      "desc_bbox": [
+        158.966552734375,
+        346.8555908203125,
+        439.6015625,
+        359.14056396484375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        442.1165466308594,
+        346.8555908203125,
+        508.1495361328125,
+        359.14056396484375
+      ]
+    }
+  ],
+  "raw_text": "130. 812785 GLUE THREADLOCKER LOCTITE 277 HIGH STRENGTH 250ML\n2BTL\nBest Regards,\nShin Yi\nMob:\n(65) 9235 6629\nCON-LASH SUPPLIES PTE LTD\n2 Tuas West Street, Singapore 637450\nTel:\n(65) 6551 9522 |\nFax:\n(65) 6863 6428 |\nEmail:\nconlash@singnet.com.sg\nOFFER:\nNo. 130 812785 SEALXPERT THREADLOCKER AT277, HIGH STRENGTH (50ML) @ S$8.00/BOTTLE\nOR LOCTITE 277 THREADLOCKER, HIGH STRENGTH 50ML @ S$18.00/BOTTLE\nJULY 05, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

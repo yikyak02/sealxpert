@@ -1,0 +1,980 @@
+{
+  "filename": "FRANCOIS(3009LG)(2)-FRANKIE FOO.pdf",
+  "num_pages": 2,
+  "customer_name": "FRANCOIS",
+  "line_items": [
+    {
+      "line_number": 2,
+      "impa_code": "550276",
+      "description": "VASELINE, 500 GRM MFG Part ID =550276,NORCHEM JAR",
+      "quantity": 2.0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5613098144531,
+        207.99754333496094,
+        451.0491943359375,
+        219.03424072265625
+      ],
+      "desc_bbox": [
+        89.39945983886719,
+        207.99754333496094,
+        483.132080078125,
+        219.03424072265625
+      ],
+      "qty_bbox": [
+        89.39945983886719,
+        207.99754333496094,
+        94.99339294433594,
+        219.03424072265625
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 3,
+      "impa_code": "692401",
+      "description": "M16X100MM MFG Part ID =692401",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5692138671875,
+        235.8375701904297,
+        400.41162109375,
+        246.874267578125
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        235.8375701904297,
+        400.41162109375,
+        246.874267578125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2986145019531,
+        235.8375701904297,
+        484.0050354003906,
+        246.874267578125
+      ]
+    },
+    {
+      "line_number": 4,
+      "impa_code": "692401",
+      "description": "M20X120MM MFG Part ID =692401,SS304",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5692138671875,
+        263.79754638671875,
+        429.93194580078125,
+        274.834228515625
+      ],
+      "desc_bbox": [
+        89.39945983886719,
+        263.79754638671875,
+        429.93194580078125,
+        274.834228515625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.29901123046875,
+        263.79754638671875,
+        484.00543212890625,
+        274.834228515625
+      ]
+    },
+    {
+      "line_number": 9,
+      "impa_code": "",
+      "description": "AMBERLITE,RESIN MB20",
+      "quantity": 1.0,
+      "unit": "BAG",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        279.1575927734375,
+        215.11087036132812,
+        290.19427490234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        217.55792236328125,
+        279.1575927734375,
+        240.12240600585938,
+        290.19427490234375
+      ]
+    },
+    {
+      "line_number": 12,
+      "impa_code": "692754",
+      "description": "STEEL,M12X60MM MFG Part ID =692754",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        361.55377197265625,
+        306.99755859375,
+        400.39617919921875,
+        318.03424072265625
+      ],
+      "desc_bbox": [
+        83.75946044921875,
+        306.99755859375,
+        400.39617919921875,
+        318.03424072265625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2831726074219,
+        306.99755859375,
+        483.0881042480469,
+        318.03424072265625
+      ]
+    },
+    {
+      "line_number": 13,
+      "impa_code": "691266",
+      "description": "UNGALV, M14X55MM MFG Part ID =691266",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        361.57879638671875,
+        334.8375244140625,
+        400.42120361328125,
+        345.87420654296875
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        334.8375244140625,
+        400.42120361328125,
+        345.87420654296875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.3081970214844,
+        334.8375244140625,
+        483.1131286621094,
+        345.87420654296875
+      ]
+    },
+    {
+      "line_number": 14,
+      "impa_code": "691181",
+      "description": "UNGALV, M10X40MM MFG Part ID =691181",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.57879638671875,
+        362.6775207519531,
+        400.42120361328125,
+        373.7142028808594
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        362.6775207519531,
+        400.42120361328125,
+        373.7142028808594
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.3081970214844,
+        362.6775207519531,
+        484.0146179199219,
+        373.7142028808594
+      ]
+    },
+    {
+      "line_number": 16,
+      "impa_code": "",
+      "description": "M20, DIN125A",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        390.51751708984375,
+        171.40542602539062,
+        401.55419921875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.29864501953125,
+        390.51751708984375,
+        484.00506591796875,
+        401.55419921875
+      ]
+    },
+    {
+      "line_number": 17,
+      "impa_code": "691697",
+      "description": "M6X60MM MFG Part ID =691697",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5658874511719,
+        418.3575134277344,
+        400.4082946777344,
+        429.3941955566406
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        418.3575134277344,
+        400.4082946777344,
+        429.3941955566406
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2952880859375,
+        418.3575134277344,
+        484.001708984375,
+        429.3941955566406
+      ]
+    },
+    {
+      "line_number": 18,
+      "impa_code": "691721",
+      "description": "M8X30MM MFG Part ID =691721",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5658874511719,
+        446.3174743652344,
+        400.4082946777344,
+        457.3541564941406
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        446.3174743652344,
+        400.4082946777344,
+        457.3541564941406
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2952880859375,
+        446.3174743652344,
+        484.001708984375,
+        457.3541564941406
+      ]
+    },
+    {
+      "line_number": 19,
+      "impa_code": "",
+      "description": "NIPPLE, HEX, REDUCING, 1/2X3/8,HP, STL 300#",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        474.157470703125,
+        326.85992431640625,
+        485.19415283203125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.28387451171875,
+        474.157470703125,
+        483.99029541015625,
+        485.19415283203125
+      ]
+    },
+    {
+      "line_number": 20,
+      "impa_code": "",
+      "description": "NIPPLE, HEX, REDUCING, 3/4X1/2,HP, STL 300#",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        501.9974670410156,
+        326.85992431640625,
+        513.0341796875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.28387451171875,
+        501.9974670410156,
+        483.99029541015625,
+        513.0341796875
+      ]
+    },
+    {
+      "line_number": 21,
+      "impa_code": "",
+      "description": "NIPPLE, HEX, REDUCING,1 1/2X3/4,HP,STL 300#",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        529.83740234375,
+        326.85992431640625,
+        540.8740844726562
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.28387451171875,
+        529.83740234375,
+        483.99029541015625,
+        540.8740844726562
+      ]
+    },
+    {
+      "line_number": 22,
+      "impa_code": "",
+      "description": "NIPPLE, HEX, REDUCING, 1X1/2,HP, STL 300#",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        557.677490234375,
+        326.85992431640625,
+        568.7141723632812
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.28387451171875,
+        557.677490234375,
+        483.99029541015625,
+        568.7141723632812
+      ]
+    },
+    {
+      "line_number": 23,
+      "impa_code": "",
+      "description": "NIPPLE, HEX, REDUCING, 2X1 1/2,HP, STL 300#",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.71995544433594,
+        585.5174560546875,
+        326.85992431640625,
+        596.5541381835938
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.28387451171875,
+        585.5174560546875,
+        483.99029541015625,
+        596.5541381835938
+      ]
+    },
+    {
+      "line_number": 24,
+      "impa_code": "591677",
+      "description": "EJECTOR PORTABLE TYPE 1-1/4X1-1/4X2 MFG Part ID =591677",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5417175292969,
+        600.9974365234375,
+        400.399169921875,
+        612.0341186523438
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        600.9974365234375,
+        400.399169921875,
+        612.0341186523438
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2861633300781,
+        600.9974365234375,
+        483.9925842285156,
+        612.0341186523438
+      ]
+    },
+    {
+      "line_number": 25,
+      "impa_code": "617129",
+      "description": "LADDER PLATFORM ALUM-ALLOY 1.8MTR MFG Part ID =617129",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        361.5335998535156,
+        616.357421875,
+        400.3959045410156,
+        627.3941040039062
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        616.357421875,
+        400.3959045410156,
+        627.3941040039062
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.28289794921875,
+        616.357421875,
+        483.08782958984375,
+        627.3941040039062
+      ]
+    },
+    {
+      "line_number": 27,
+      "impa_code": "232268",
+      "description": "NEEDLES, SAIL MAKERS, #14, 75MM MFG Part ID =232268,CHINA",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.560546875,
+        631.7174072265625,
+        432.1563415527344,
+        642.7540893554688
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        631.7174072265625,
+        432.1563415527344,
+        642.7540893554688
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2914123535156,
+        631.7174072265625,
+        483.9978332519531,
+        642.7540893554688
+      ]
+    },
+    {
+      "line_number": 28,
+      "impa_code": "232269",
+      "description": "NEEDLES, SAIL MAKERS, #15, 65MM MFG Part ID =232269,CHINA",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.560546875,
+        647.1973876953125,
+        432.1563415527344,
+        658.2340698242188
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        647.1973876953125,
+        432.1563415527344,
+        658.2340698242188
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2914123535156,
+        647.1973876953125,
+        483.9978332519531,
+        658.2340698242188
+      ]
+    },
+    {
+      "line_number": 29,
+      "impa_code": "232261",
+      "description": "LEATHER PALMS, SAIL MAKERS, RIGHT MFG Part ID =232261,CHINA",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.55194091796875,
+        662.557373046875,
+        432.16064453125,
+        673.5940551757812
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        662.557373046875,
+        432.16064453125,
+        673.5940551757812
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.29571533203125,
+        662.557373046875,
+        484.00213623046875,
+        673.5940551757812
+      ]
+    },
+    {
+      "line_number": 30,
+      "impa_code": "232262",
+      "description": "LEATHER PALMS, SAIL MAKERS, LEFT MFG Part ID =232262,CHINA",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5372314453125,
+        677.9173583984375,
+        432.1585388183594,
+        688.9540405273438
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        677.9173583984375,
+        432.1585388183594,
+        688.9540405273438
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2936096191406,
+        677.9173583984375,
+        484.0000305175781,
+        688.9540405273438
+      ]
+    },
+    {
+      "line_number": 33,
+      "impa_code": "450571",
+      "description": "500GM MFG Part ID =450571,MOLYSLIP",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        361.5673828125,
+        705.7573852539062,
+        448.0292053222656,
+        716.7940673828125
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        705.7573852539062,
+        448.0292053222656,
+        716.7940673828125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2884826660156,
+        705.7573852539062,
+        486.65802001953125,
+        716.7940673828125
+      ]
+    },
+    {
+      "line_number": 34,
+      "impa_code": "450594",
+      "description": "500ML MFG Part ID =450594,MOLYSLIP",
+      "quantity": 0,
+      "unit": "CAN",
+      "impa_bbox": [
+        361.5611267089844,
+        733.7177734375,
+        448.02294921875,
+        744.7544555664062
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        733.7177734375,
+        448.02294921875,
+        744.7544555664062
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.2822265625,
+        733.7177734375,
+        486.6517639160156,
+        744.7544555664062
+      ]
+    },
+    {
+      "line_number": 35,
+      "impa_code": "613674",
+      "description": "KNIFE PUTTY 65MM MFG Part ID =613674,CHINA",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.5638122558594,
+        749.0777587890625,
+        432.17095947265625,
+        760.1144409179688
+      ],
+      "desc_bbox": [
+        105.71995544433594,
+        749.0777587890625,
+        432.17095947265625,
+        760.1144409179688
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.3060302734375,
+        749.0777587890625,
+        484.012451171875,
+        760.1144409179688
+      ]
+    },
+    {
+      "line_number": 37,
+      "impa_code": "614068",
+      "description": "BAND,HOSE,SS,15-24MM MFG Part ID =614068,TAIWAN",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.68927001953125,
+        89.91758728027344,
+        441.08203125,
+        100.95428466796875
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        89.91758728027344,
+        441.08203125,
+        100.95428466796875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4390563964844,
+        89.91758728027344,
+        484.1454772949219,
+        100.95428466796875
+      ]
+    },
+    {
+      "line_number": 38,
+      "impa_code": "614070",
+      "description": "BAND,HOSE,SS,32-44MM MFG Part ID =614070,TAIWAN",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.68927001953125,
+        105.39762878417969,
+        441.08203125,
+        116.434326171875
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        105.39762878417969,
+        441.08203125,
+        116.434326171875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4390563964844,
+        105.39762878417969,
+        484.1454772949219,
+        116.434326171875
+      ]
+    },
+    {
+      "line_number": 39,
+      "impa_code": "614072",
+      "description": "BAND,HOSE,SS,58-75MM MFG Part ID =614072,TAIWAN",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.68927001953125,
+        120.75761413574219,
+        441.08203125,
+        131.7943115234375
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        120.75761413574219,
+        441.08203125,
+        131.7943115234375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4390563964844,
+        120.75761413574219,
+        484.1454772949219,
+        131.7943115234375
+      ]
+    },
+    {
+      "line_number": 40,
+      "impa_code": "232907",
+      "description": "RAGS,100%\nCOTTON,WHITE,WTR,PKG=250KG",
+      "quantity": 0,
+      "unit": "KG",
+      "impa_bbox": [
+        361.71124267578125,
+        148.59764099121094,
+        400.55364990234375,
+        159.63433837890625
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        148.59764099121094,
+        485.9322204589844,
+        159.63433837890625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        105.83995056152344,
+        148.59764099121094,
+        256.95159912109375,
+        159.63433837890625
+      ]
+    },
+    {
+      "line_number": 42,
+      "impa_code": "590463",
+      "description": "CHISEL,JET,PNEUMATIC,COMPLETE,JEX24 KOHKI",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.83995056152344,
+        176.4375457763672,
+        333.14886474609375,
+        187.4742431640625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4078674316406,
+        176.4375457763672,
+        484.1142883300781,
+        187.4742431640625
+      ]
+    },
+    {
+      "line_number": 43,
+      "impa_code": "590468",
+      "description": "NEEDLES,CHISEL,JET,3X180MM,100/PKG KOHKI",
+      "quantity": 0,
+      "unit": "BOX",
+      "impa_bbox": null,
+      "desc_bbox": [
+        105.83995056152344,
+        204.27757263183594,
+        333.14886474609375,
+        215.31427001953125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4078674316406,
+        204.27757263183594,
+        486.45355224609375,
+        215.31427001953125
+      ]
+    },
+    {
+      "line_number": 45,
+      "impa_code": "350173",
+      "description": "NOM SIZE MFG Part ID =350173, TAIWAN",
+      "quantity": 0,
+      "unit": "MTR",
+      "impa_bbox": [
+        361.6731872558594,
+        232.23753356933594,
+        403.32183837890625,
+        243.27423095703125
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        232.23753356933594,
+        443.58514404296875,
+        243.27423095703125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4221496582031,
+        232.23753356933594,
+        488.29010009765625,
+        243.27423095703125
+      ]
+    },
+    {
+      "line_number": 46,
+      "impa_code": "351252",
+      "description": "COUPLER, PLUG, 30PH 3/8, SS =351252,NITTO,JAPAN",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        304.67987060546875,
+        260.07757568359375,
+        406.1610412597656,
+        271.1142578125
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        260.07757568359375,
+        406.1610412597656,
+        271.1142578125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.43798828125,
+        260.07757568359375,
+        484.1444091796875,
+        271.1142578125
+      ]
+    },
+    {
+      "line_number": 47,
+      "impa_code": "351222",
+      "description": "COUPLER, SOCKET, 30SH 3/8, SS =351222,NITTO,JAPAN",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        304.67987060546875,
+        287.91754150390625,
+        406.1610412597656,
+        298.9542236328125
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        287.91754150390625,
+        406.1610412597656,
+        298.9542236328125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.43798828125,
+        287.91754150390625,
+        484.1444091796875,
+        298.9542236328125
+      ]
+    },
+    {
+      "line_number": 48,
+      "impa_code": "612754",
+      "description": "HAMMER,RUBBER MALLET,795GM MFG Part ID =612754,HANS",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.6907043457031,
+        303.277587890625,
+        428.6998291015625,
+        314.31427001953125
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        303.277587890625,
+        428.6998291015625,
+        314.31427001953125
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.39892578125,
+        303.277587890625,
+        484.1053466796875,
+        314.31427001953125
+      ]
+    },
+    {
+      "line_number": 49,
+      "impa_code": "613066",
+      "description": "PUNCH SET CENTER COMBINATI 150MM\n12P/SET",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        361.6735534667969,
+        331.1175537109375,
+        428.27099609375,
+        342.15423583984375
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        331.1175537109375,
+        483.2097473144531,
+        342.15423583984375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        105.83995056152344,
+        331.1175537109375,
+        142.77035522460938,
+        342.15423583984375
+      ]
+    },
+    {
+      "line_number": 50,
+      "impa_code": "613080",
+      "description": "10MM, 7PCS MFG Part ID =613080,ECLIPSE",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        361.68719482421875,
+        358.95751953125,
+        438.1169738769531,
+        369.99420166015625
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        358.95751953125,
+        438.1169738769531,
+        369.99420166015625
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.40875244140625,
+        358.95751953125,
+        479.1940002441406,
+        369.99420166015625
+      ]
+    },
+    {
+      "line_number": 51,
+      "impa_code": "174271",
+      "description": "YACHT MOP, COMPLETE =174271,INDONESIA/MALAYSIA",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        304.67987060546875,
+        386.9175109863281,
+        447.5215148925781,
+        397.9541931152344
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        386.9175109863281,
+        447.5215148925781,
+        397.9541931152344
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.4165954589844,
+        386.9175109863281,
+        483.2215270996094,
+        397.9541931152344
+      ]
+    },
+    {
+      "line_number": 52,
+      "impa_code": "174272",
+      "description": "YACHT MOP, REPLACEMENT HEAD (ONLY) MFG Part ID =174272,INDONESIA",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.6807861328125,
+        402.2774963378906,
+        453.88458251953125,
+        413.3141784667969
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        402.2774963378906,
+        453.88458251953125,
+        413.3141784667969
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.419677734375,
+        402.2774963378906,
+        484.1260986328125,
+        413.3141784667969
+      ]
+    },
+    {
+      "line_number": 59,
+      "impa_code": "232093",
+      "description": "HOLDING MAGNET FOR PILOT LADDER MFG Part ID =232093",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        361.6619873046875,
+        417.63751220703125,
+        400.50439453125,
+        428.6741943359375
+      ],
+      "desc_bbox": [
+        105.83995056152344,
+        417.63751220703125,
+        400.50439453125,
+        428.6741943359375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        467.3987121582031,
+        417.63751220703125,
+        484.1051330566406,
+        428.6741943359375
+      ]
+    }
+  ],
+  "raw_text": "Classification: Restricted\nClassification: Restricted\nDear    Sir / Mdm ,\nPlease quote or offer equivalent\nNo.\nSource Product Desc.\nItem Remark\nUnit\nQuantity\n2\nVASELINE, 500 GRM\nMFG Part ID =550276,NORCHEM\nJAR\n2.00\n3\nDOG BOLT WITH WING NUT, BRONZE,\nM16X100MM\nMFG Part ID =692401\nPCS\n20.00\n4\nDOG BOLT, STAINLESS STEEL,\nM20X120MM\nMFG Part ID =692401,SS304\nPCS\n10.00\n9\nAMBERLITE,RESIN MB20 (BAG OF 25KG)\nMFG Part ID =LOCAL\nBAG\n3.00\n12\nBOLT WITH NUT, HEX HEAD, STAINLESS\nSTEEL,M12X60MM\nMFG Part ID =692754\nSET\n30.00\n13\nBOLT WITH NUT, HEX HEAD, STEEL,\nUNGALV, M14X55MM\nMFG Part ID =691266\nSET\n30.00\n14\nBOLT WITH NUT, HEX HEAD, STEEL,\nUNGALV, M10X40MM\nMFG Part ID =691181\nPCS\n30.00\n16\nWASHER PLAIN STAINLESS STEEL 316,\nM20, DIN125A\nPCS\n100.00\n17\nBOLT, HEX HEAD, STAINLESS STEEL A4,\nM6X60MM\nMFG Part ID =691697\nPCS\n30.00\n18\nBOLT, HEX HEAD, STAINLESS STEEL A4,\nM8X30MM\nMFG Part ID =691721\nPCS\n30.00\n19\nNIPPLE, HEX, REDUCING, 1/2X3/8,HP, STL\nMFG Part ID =731924BSP H/P\n300#\nPCS\n10.00\n20\nNIPPLE, HEX, REDUCING, 3/4X1/2,HP, STL\nMFG Part ID =731927BSP H/P\n300#\nPCS\n10.00\n21\nNIPPLE, HEX, REDUCING,1 1/2X3/4,HP,STL\nMFG Part ID =731934BSP H/P\n300#\nPCS\n10.00\n22\nNIPPLE, HEX, REDUCING, 1X1/2,HP, STL\nMFG Part ID =731929BSP H/P\n300#\nPCS\n10.00\n23\nNIPPLE, HEX, REDUCING, 2X1 1/2,HP, STL\nMFG Part ID =731940BSP H/P\n300#\nPCS\n5.00\n24\nEJECTOR PORTABLE TYPE 1-1/4X1-1/4X2\nMFG Part ID =591677\nPCS\n1.00\n25\nLADDER PLATFORM ALUM-ALLOY 1.8MTR\nMFG Part ID =617129\nSET\n1.00\n27\nNEEDLES, SAIL MAKERS, #14, 75MM\nMFG Part ID =232268,CHINA\nPCS\n5.00\n28\nNEEDLES, SAIL MAKERS, #15, 65MM\nMFG Part ID =232269,CHINA\nPCS\n5.00\n29\nLEATHER PALMS, SAIL MAKERS, RIGHT\nMFG Part ID =232261,CHINA\nPCS\n5.00\n30\nLEATHER PALMS, SAIL MAKERS, LEFT\nMFG Part ID =232262,CHINA\nPCS\n5.00\n33\nGREASE,MOLYSLIP H/SPEED BEARING,\n500GM\nMFG Part ID =450571,MOLYSLIP\nCAN\n1.00\n34\nPASTE,ASSEMBLY,MOLYSLIP AS-40,\n500ML\nMFG Part ID =450594,MOLYSLIP\nCAN\n1.00\n35\nKNIFE PUTTY 65MM\nMFG Part ID =613674,CHINA\nPCS\n20.00\n\n36\nBAND,HOSE,SS,11-17MM\nMFG Part ID =614066,TAIWAN\nPCS\n20.00\n37\nBAND,HOSE,SS,15-24MM\nMFG Part ID =614068,TAIWAN\nPCS\n20.00\n38\nBAND,HOSE,SS,32-44MM\nMFG Part ID =614070,TAIWAN\nPCS\n20.00\n39\nBAND,HOSE,SS,58-75MM\nMFG Part ID =614072,TAIWAN\nPCS\n20.00\n40\nRAGS,100%\nCOTTON,WHITE,WTR,PKG=250KG\nMFG Part ID =232907\nPKG\n3.00\n42\nCHISEL,JET,PNEUMATIC,COMPLETE,JEX24\nMFG Part ID =590463,NITTO\nKOHKI\nPCS\n2.00\n43\nNEEDLES,CHISEL,JET,3X180MM,100/PKG\nMFG Part ID =590468,NITTO\nKOHKI\nBOX\n10.00\n45\nHOSE, WATER, PVC SUCT/DEL, 38MM\nNOM SIZE\nMFG Part ID =350173, TAIWAN\nMTR\n50.00\n46\nCOUPLER, PLUG, 30PH 3/8, SS\nMFG Part ID\n=351252,NITTO,JAPAN\nPCS\n15.00\n47\nCOUPLER, SOCKET, 30SH 3/8, SS\nMFG Part ID\n=351222,NITTO,JAPAN\nPCS\n15.00\n48\nHAMMER,RUBBER MALLET,795GM\nMFG Part ID =612754,HANS\nPCS\n2.00\n49\nPUNCH SET CENTER COMBINATI 150MM\n12P/SET\nMFG Part ID =613066,TUYO\nSET\n1.00\n50\nPUNCH SET,PIN,COMBINATION 2-5-\n10MM, 7PCS\nMFG Part ID =613080,ECLIPSE\nEA\n1.00\n51\nYACHT MOP, COMPLETE\nMFG Part ID\n=174271,INDONESIA/MALAYSIA\nSET\n10.00\n52\nYACHT MOP, REPLACEMENT HEAD (ONLY)\nMFG Part ID =174272,INDONESIA\nPCS\n50.00\n59\nHOLDING MAGNET FOR PILOT LADDER\nMFG Part ID =232093\nPCS\n3.00\nThanks  &  Best regards,\nFrank  Foo  |\nCustomer Account Officer\nFrancois Marine Services Pte Ltd\n30 Pandan Road, Singapore 609277\nDDI:\n+65 6727 2185 |\nM:\n+65 8157 0701 |\nT:\n+65 6727 2200|\nF:\n+65 6776 8122\nW:\nwww.francoismarine.com\nE:\nFrankie.Foo@francoismarine.com\nOFFER:\nNo. 2 550276 SEALXPERT VASELINE (500 GRAM) VSL \"STOCK\" Stock REF:550276S\nNo. 33 450571 SEALXPERT HI-SPEED MOLY GREASE (2.5 KG) MOGS25 @ S$37.00/CAN\nNo. 34 450594 SEALXPERT MOLY G-N PASTE (0.5KG) GNP @ S$18.50/TIN\nSEPTEMBER 30, 2021",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

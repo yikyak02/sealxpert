@@ -1,0 +1,64 @@
+{
+  "filename": "AVALONTEC(2107PP0(1)-MANGAI.pdf",
+  "num_pages": 1,
+  "customer_name": "AVALONTEC",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "CEMENT REMOVER QTY \u2013 1200 1200 LTRS (200 LTR PER HOLD ) FOR 5 HOLDS +",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        461.5788269042969,
+        128.97991943359375,
+        500.23284912109375,
+        139.97991943359375
+      ],
+      "qty_bbox": [
+        90.0250015258789,
+        128.97991943359375,
+        98.39700317382812,
+        139.97991943359375
+      ],
+      "unit_bbox": null
+    },
+    {
+      "line_number": 1,
+      "impa_code": "",
+      "description": "Bukit Batok Crescent,",
+      "quantity": 1.0,
+      "unit": "PCS",
+      "impa_bbox": null,
+      "desc_bbox": [
+        80.02200317382812,
+        299.0198974609375,
+        175.31503295898438,
+        310.0198974609375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": null
+    },
+    {
+      "line_number": null,
+      "impa_code": "658064",
+      "description": ".",
+      "quantity": 0,
+      "unit": "PCS",
+      "impa_bbox": [
+        127.05000305175781,
+        326.0299377441406,
+        163.4220428466797,
+        337.0299377441406
+      ],
+      "desc_bbox": null,
+      "qty_bbox": null,
+      "unit_bbox": null
+    }
+  ],
+  "raw_text": "Dear Sales,\nPlease quote for the below item\n1.\nCEMENT REMOVER         QTY \u2013 1200         1200 LTRS (200 LTR PER HOLD ) FOR 5 HOLDS +\nDECK CHEMO  / UNITOR\nThanks & Regards,\nMANGAI\nAvalontec Singapore Pte. Ltd.\n1 Bukit Batok Crescent,\n#05-30, WCEGA Plaza,\nSingapore \u2013 658064.\nTel. No. :  65154280\nFax. No.:  65154281\nEmail :  info@avalontec.com.sg\nwebsite : www. avalontec.com.sg\nAUTHORISED LALIZAS DISTRIBUTORS AND STOCKIST IN SINGAPORE / INDIA\nOFFER:\nNo. 1 ECOTREAT CEMENT REMOVER (20 LTRS) @ S$65.00/CAN (\nNON RETURNABLE\n)\nJuly 21, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

@@ -1,0 +1,63 @@
+{
+  "filename": "NILEMARITIME(2204PP)(1)-RAZI.pdf",
+  "num_pages": 1,
+  "customer_name": "NILEMARITIME",
+  "line_items": [
+    {
+      "line_number": 1,
+      "impa_code": "812346",
+      "description": "812346 WENCON HI-TEMP COATING GREEN, #1060 0.5KG PCE 18",
+      "quantity": 0,
+      "unit": "SET",
+      "impa_bbox": [
+        83.2249984741211,
+        205.449951171875,
+        115.875,
+        217.51995849609375
+      ],
+      "desc_bbox": [
+        71.625,
+        199.24993896484375,
+        330.3599853515625,
+        223.51995849609375
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        347.8999938964844,
+        205.449951171875,
+        364.9399719238281,
+        217.51995849609375
+      ]
+    },
+    {
+      "line_number": 3,
+      "impa_code": "812349",
+      "description": "812349 WENCON DEGREASING AGENT, CLEANER #1100 0.5LTR",
+      "quantity": 0,
+      "unit": "PC",
+      "impa_bbox": [
+        83.2249984741211,
+        265.64990234375,
+        115.875,
+        277.71990966796875
+      ],
+      "desc_bbox": [
+        71.625,
+        259.64990234375,
+        330.3599853515625,
+        283.71990966796875
+      ],
+      "qty_bbox": null,
+      "unit_bbox": [
+        284.1000061035156,
+        265.64990234375,
+        301.30999755859375,
+        277.71990966796875
+      ]
+    }
+  ],
+  "raw_text": "Good day to you.\nPlease quote for the following items:\nEquiptment\nType\nHEATING COIL REPAIR KIT\n1\n812346\nWENCON HI-TEMP COATING\nGREEN, #1060 0.5KG\nPCE\n18\nSET\n2\nHSTDK\nWENCON REINFORCMENT TAPE,\n10 METERS\nNRL\n36\nFOR USE WITH WENCON\nHI- TEMPERATURE\n3\n812349\nWENCON DEGREASING AGENT,\nCLEANER #1100 0.5LTR\nPCE\n12\nThanks & Best Regards\nMs. Razi\nNILE MARITIME SERVICES PTE. LTD.\nNo.7 Toh Guan Road East , #03-01 ALPHA INDUSTRIAL BLDG , SINGAPORE 608599\n\uf028\n+65 6861-9662  |\n\uf037\n+65 6861-9663\n\uf02a\nnilesvcs@singnet.com.sg\nWEBSITE:\nwww.nilemaritime.com\nOFFER:\nNo. 1 812346 SEALXPERT PS108 HI-TEMP EPOXY PUTTY (GW: 500 GRAMS) @ S$34.80/SET\nNo. 2 WRAP SEAL PLUS GLASS TAPE 50MM X 30M X 0.25MM (GT050) @ S$5.40/PC\nNo. 2 812349 SEALXPERT ADHESIVE PRIMER (150ML) APM @ S$12.00/CAN\nApril 22, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}

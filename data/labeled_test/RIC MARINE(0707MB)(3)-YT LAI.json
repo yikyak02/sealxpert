@@ -1,0 +1,32 @@
+{
+  "filename": "RIC MARINE(0707MB)(3)-YT LAI.pdf",
+  "num_pages": 1,
+  "customer_name": "RIC",
+  "line_items": [
+    {
+      "line_number": null,
+      "impa_code": "450594",
+      "description": "SLXPERT MOLY",
+      "quantity": 0,
+      "unit": "EA",
+      "impa_bbox": [
+        504.9126892089844,
+        279.8371887207031,
+        528.2648315429688,
+        289.3921813964844
+      ],
+      "desc_bbox": null,
+      "qty_bbox": null,
+      "unit_bbox": [
+        530.2626953125,
+        279.8371887207031,
+        571.499755859375,
+        289.3921813964844
+      ]
+    }
+  ],
+  "raw_text": "OFFER:\nNo. 10 SEALXPERT OIL SORBENT SHEET\n100SHEETS (480MM X 500MM) OSS @ S$38.00/PACK\nOFFER:\nNo. 14 450594 SEALXPERT MOLY\nG-N PASTE (0.5KG) GNP @ S$20.00/TIN\nJULY 07, 2022",
+  "annotation_version": "1.0",
+  "annotator": null,
+  "notes": null
+}
